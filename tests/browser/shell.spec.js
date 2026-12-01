@@ -17,6 +17,7 @@ test('library search, category, sort, query links, reset and language navigation
 test('header search and random game reach playable pages; category pages work without JavaScript',async({page,browser})=>{
  await page.goto('/');await page.locator('#header-game-search').fill('typing');await page.locator('.header-search button').click();await expect(page).toHaveURL(/\/play\/\?q=typing/);await expect(page.locator('[data-library-grid] .game-card:visible')).toHaveCount(1);
  await page.goto('/');await page.locator('.hero-actions [data-random-game]').click();await expect(page.locator('[data-game-player]')).toBeVisible();
+ await page.goto('/play/koi-pond/');await page.locator('[data-locale=tr]').click();await expect(page).toHaveURL(/\/tr\/play\/koi-pond\/$/);await page.locator('.header-actions [data-random-game]').click();await expect(page).toHaveURL(/\/tr\/(?:play\/[^/]+|challenge)\/$/);await expect(page.locator('html')).toHaveAttribute('lang','tr');
  const context=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});const plain=await context.newPage();await plain.goto('http://127.0.0.1:4173/games/story/');await expect(plain.locator('[data-navigation]')).toBeVisible();await expect(plain.locator('[data-library-grid] .game-card:visible')).toHaveCount(2);await context.close();
 });
 test('hosted games play inside the shared shell; all pages have the same brand',async({page})=>{

@@ -22,7 +22,7 @@
     { "testedWidthPx": 1366, "columns": 5 },
     { "testedWidthPx": 1600, "columns": 6 }
   ],
-  "initialHomeAssetsGzipBytes": { "javascript": 36538, "css": 6254 },
+  "initialHomeAssetsGzipBytes": { "javascript": 36534, "css": 6254 },
   "allResponsiveCoverWebpBytes": 256968,
   "laboratoryVitals": {
     "method": "Three cold browser contexts per device on local production preview; PerformanceObserver LCP, CLS and Event Timing",

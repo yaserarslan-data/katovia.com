@@ -22,8 +22,7 @@ export function mountLibrary(root=document) {
 }
 export function mountPlatformActions(root=document) {
   const removers=[];
-  let routes=[];try{routes=JSON.parse(root.body.dataset.randomPool||'[]');}catch{}
-  for(const link of root.querySelectorAll('[data-random-game]')){const onClick=()=>{const candidates=routes.filter(route=>route!==location.pathname);const target=candidates[Math.floor(Math.random()*candidates.length)];if(target)link.href=target;};link.addEventListener('click',onClick);removers.push(()=>link.removeEventListener('click',onClick));}
+  for(const link of root.querySelectorAll('[data-random-game]')){const onClick=()=>{let routes=[];try{routes=JSON.parse(root.body.dataset.randomPool||'[]');}catch{}const candidates=routes.filter(route=>route!==location.pathname);const target=candidates[Math.floor(Math.random()*candidates.length)];if(target)link.href=target;};link.addEventListener('click',onClick);removers.push(()=>link.removeEventListener('click',onClick));}
   const player=root.querySelector('[data-game-player]'),button=root.querySelector('[data-fullscreen]');
   if(player&&button){const onClick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await player.requestFullscreen();}catch{const status=root.querySelector('[data-player-status]');if(status)status.textContent=i18n.t('platform.feedbackFullscreen');}};button.addEventListener('click',onClick);removers.push(()=>button.removeEventListener('click',onClick));}
   return ()=>removers.forEach(remove=>remove());
