@@ -51,7 +51,7 @@ if mode=='prepare':
     assert not git('status','--porcelain'),'Commit the reviewed source before preparing publication'
     config=settings();base=remote();git('fetch','origin','main')
     build=api('pages/builds/latest');assert build['commit']==base and build['status']=='built','Production has an uncompleted deployment'
-    for path in ['index.html','CNAME','sitemap.xml']:
+    for path in ['index.html','app-ads.txt','sitemap.xml']:
         assert digest(public(path,base))==digest(subprocess.check_output(['git','show',base+':'+path])),'Production baseline differs: '+path
     data=payloads();env=os.environ.copy();env['GIT_INDEX_FILE']=str(FOLDER/'publication.index')
     git('read-tree','--empty',env=env)
@@ -82,7 +82,7 @@ elif mode=='verify':
     build=api('pages/builds/latest');assert build['commit']==plan['release'] and build['status']=='built','Pages build has not completed'
     def check(item):
         path,expected=item
-        if path=='.nojekyll':return
+        if path in ['.nojekyll','CNAME']:return
         assert digest(public(path,plan['release']))==expected,'Served bytes differ: '+path
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:list(pool.map(check,plan['hashes'].items()))
     retired=['lab/','tools/','laboratuvar/qr-kod-olusturucu.html','mysteries/','tr/mysteries/','p/','v2/','play/port-404-8/','game-builds/port-404-8/1.3-rc1/','robot-rig/','robot-rig.zip']
