@@ -1,0 +1,8 @@
+header, header nav { flex-wrap:wrap; gap:12px; }
+header nav a { display:inline-flex; align-items:center; min-height:44px; }
+button, select, input[type=text] { min-height:44px; }
+button { min-width:44px; }
+.controls label, .sliders label { max-width:100%; }
+label, .hint { font-size:14px; }
+header a { overflow-wrap:anywhere; }
+@media(max-width:600px) { header { align-items:flex-start; } header nav { justify-content:flex-start; } }
