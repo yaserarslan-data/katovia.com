@@ -1,6 +1,6 @@
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { dirname } from 'node:path';
-import { safePath, hash } from './legacy.mjs';
+import { safePath, hash } from './files.mjs';
 import { repoRoot, distRoot } from './paths.mjs';
 
 export const gameBuildFiles = JSON.parse(await readFile(new URL('./game-build-manifest.json', import.meta.url), 'utf8'));

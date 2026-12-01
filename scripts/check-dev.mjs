@@ -1,10 +1,11 @@
+import { standaloneGameFiles } from './standalone-games.mjs';
+import { standaloneGames } from '../src/catalog/standalone-games.js';
 import { createServer } from 'vite';
 import { chromium } from '@playwright/test';
 import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { repoRoot } from './paths.mjs';
 import { sections } from '../src/catalog/registry.js';
-import { mysteryRoutes } from '../src/catalog/mysteries.js';
 import { creations } from '../src/catalog/creations.js';
 
 const server = await createServer({ configFile: resolve(repoRoot, 'vite.config.js'), server: { port: 0, host: '127.0.0.1' } });
@@ -12,7 +13,7 @@ let browser;
 try {
   await server.listen();
   const base = `http://127.0.0.1:${server.httpServer.address().port}`;
-  for (const route of ['/', '/v2/', ...sections.map((section) => section.route), ...creations.map(entry=>entry.route), ...mysteryRoutes, '/tools/alphabet-lab/', '/lab/guzel-sozler/', '/laboratuvar/qr-kod-olusturucu.html', '/laboratuvar/dijital-kartvizit-olusturucu.html']) {
+  for (const route of ['/', ...sections.map(section => section.route), ...creations.map(entry => entry.route), '/game-builds/approve-or-deny/1.1/', ...standaloneGames.flatMap(game=>[game.route,game.trRoute]), ...standaloneGameFiles.filter(file=>!file.path.endsWith('.html')).map(file=>'/'+file.path)]) {
     const response = await fetch(base + route);
     if (response.status !== 200) throw new Error(`Dev ${route}: ${response.status}`);
     if (route === '/' && !(await response.text()).includes('data-daily-mount')) throw new Error('Dev root shell missing');
@@ -25,20 +26,9 @@ try {
   await page.goto(base + '/');
   await page.waitForSelector('html.js', { timeout: 10000 });
   await page.locator('[data-menu-toggle]').click();
-  await page.getByRole('navigation').getByRole('link', { name: 'TOOLS', exact: true }).click();
-  await page.waitForURL('**/tools/');
+  await page.getByRole('navigation').getByRole('link', { name: 'PLAY', exact: true }).click();
+  await page.waitForURL('**/play/');
   if (errors.length) throw new Error(errors.join('\n'));
-  await page.goto(base + '/tr/mysteries/');
-  await page.locator('input[name=q]').fill('Voynich');
-  await page.locator('[data-case-link]:visible').click();
-  await page.waitForURL('**/tr/mysteries/voynich-manuscript/**');
-  if (await page.locator('.mystery-content section').count() !== 11) throw new Error('Dev research sections missing');
-  if (errors.length) throw new Error(errors.join('\n'));
-  await page.goto(base + '/tools/alphabet-lab/');
-  await page.waitForSelector('[data-tool][data-ready="true"]');
-  await page.locator('[data-alpha-profile="greek-modern"]').click();
-  if(await page.locator('[data-alpha-symbol]').count()!==24)throw new Error('Dev Alphabet grid mismatch');
-  if(errors.length)throw new Error(errors.join('\n'));
   await page.goto(base + '/create/language-forge/');
   await page.waitForSelector('[data-forge][data-ready="true"]');
   await page.locator('[data-forge-submit]').click();
@@ -48,7 +38,7 @@ try {
   await page.locator('[data-locale="tr"]').click();
   if(await page.locator('[data-forge-name]').textContent()!==language)throw new Error('Dev Forge locale changed identity');
   if(errors.length)throw new Error(errors.join('\n'));
-  console.log('Dev smoke passed: root shell, app/mystery/Forge routes, QR, true 404, source modules, mobile navigation and Forge locale preservation.');
+  console.log('Dev smoke passed: root shell, game/Forge routes, true 404, source modules, mobile navigation and Forge locale preservation.');
 } finally {
   await browser?.close();
   await server.close();

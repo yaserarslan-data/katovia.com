@@ -1,59 +1,53 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { readFile, access } from 'node:fs/promises';
 import { resolve } from 'node:path';
-import { sections, entries } from '../src/catalog/registry.js';
+import { sections } from '../src/catalog/registry.js';
+import { hostedGames } from '../src/catalog/games.js';
 import { createStaticServer } from '../scripts/server.mjs';
-import { manifest, checkLegacy, safePath } from '../scripts/legacy.mjs';
+import { safePath } from '../scripts/files.mjs';
 import { checkArtifact, artifactFiles } from '../scripts/check-artifact.mjs';
 import { repoRoot, distRoot } from '../scripts/paths.mjs';
 
-test('authorized cleanup preserves legacy routes and remaining bytes without retired vendor or unused JPEGs', async () => {
-  assert.equal(manifest.files.length, 21);
-  const expected = { config: 2, html: 9, data: 6, js: 4 };
-  assert.deepEqual(await checkLegacy(), expected);
-  assert.deepEqual(await checkLegacy(distRoot, { rootCutover: true }), { ...expected, html: 8 });
-  await checkArtifact();
+const retired = ['/v2/', '/v2/tools/', '/mysteries/', '/tr/mysteries/', '/lab/', '/lab/guzel-sozler/', '/laboratuvar/qr-kod-olusturucu.html', '/tools/', '/tools/alphabet-lab/', '/tools/image-compressor/', '/tools/lucky-draw/', '/tools/pixel-art-grid/', '/p/', '/play/port-404-8/', '/game-builds/port-404-8/1.3-rc1/', '/robot-rig/', '/robot-rig.zip', '/tanitim/katovia-tanitim.html'];
+
+test('production contains only current pages, game assets and essential static files', async () => {
+  assert.deepEqual(await checkArtifact(), { pages: 37, games: 16 });
+  assert.deepEqual(sections.map(section => section.id), ['today', 'play', 'challenge', 'create']);
+  assert.equal(hostedGames.length, 6);
   const files = await artifactFiles();
-  assert.equal(files.some((file) => /^(tanitim|docs|src|scripts|node_modules|\.git)\//.test(file)), false);
-});
-test('allowlist rejects traversal and absolute paths', () => {
-  for (const path of ['../index.html', '/index.html', 'C:/private', 'foo\\bar', './index.html']) assert.throws(() => safePath(repoRoot, path));
-});
-test('registry has unique IDs, honest status and existing legacy targets', async () => {
-  assert.equal(new Set(entries.map((entry) => entry.id)).size, entries.length);
-  assert.equal(sections.length, 6);
-  assert.deepEqual(sections.filter((section) => section.status === 'available').map((section) => section.id), ['today', 'play', 'challenge', 'create', 'tools']);
-  for (const entry of entries) {
-    assert.equal(entry.status, 'legacy');
-    await readFile(resolve(distRoot, entry.route.slice(1), entry.route.endsWith('/') ? 'index.html' : ''));
+  for (const path of files) {
+    assert.doesNotMatch(path, /^(?:v2|lab|laboratuvar|tools|mysteries|p|robot-rig|tanitim|src|docs|scripts|node_modules|\.git)\//);
+    assert.doesNotMatch(path, /port-404-8|robot-rig/);
+    if (/\.(?:html|js|css|xml)$/.test(path)) {
+      const text = await readFile(resolve(distRoot, path), 'utf8');
+      assert.doesNotMatch(text, /PORT 404\/\/8|Quiz Creator|Alphabet Lab|Beautiful Quotes|Robot Companion|data-mystery-entry|data-creator/i, path);
+      assert.doesNotMatch(text, /(?:href|src)=["']\/(?:tools|lab|laboratuvar|mysteries|tr\/mysteries|p|v2)\//, path);
+    }
+  }
+  for (const path of ['index.html', 'robot-rig', 'robot-rig.zip', 'laboratuvar', 'Yeni klasör', 'tanitim', 'src/tools', 'src/creator', 'src/mysteries', 'src/content/mysteries', 'game-builds/port-404-8', 'site/v2', 'site/lab', 'site/tools', 'site/mysteries', 'site/tr', 'site/p']) {
+    await assert.rejects(access(resolve(repoRoot, path)), path);
   }
 });
-test('plain static artifact direct loads, refreshes, query and 404 do not rely on SPA fallback', async () => {
+
+test('allowlist paths cannot escape their output directory', () => {
+  for (const path of ['../index.html', '/index.html', 'C:/private', 'foo\\bar', './index.html']) assert.throws(() => safePath(repoRoot, path));
+});
+
+test('current pages load directly; removed routes return a real 404', async () => {
   const server = createStaticServer(distRoot);
-  await new Promise((done) => server.listen(0, '127.0.0.1', done));
+  await new Promise(done => server.listen(0, '127.0.0.1', done));
   const base = `http://127.0.0.1:${server.address().port}`;
   try {
-    for (const route of ['/', ...sections.map((section) => section.route)]) {
-      for (let refresh = 0; refresh < 2; refresh++) {
-        const response = await fetch(base + route);
-        assert.equal(response.status, 200);
-        assert.match(await response.text(), /<html lang="en">/);
-      }
+    for (const route of ['/', ...sections.map(section => section.route), '/create/language-forge/', '/d/?id=v1.300', ...hostedGames.flatMap(game => [game.route, game.runtime])]) {
+      assert.equal((await fetch(base + route)).status, 200, route);
     }
-    assert.equal((await fetch(`${base}/today/?preview=1`)).status, 200);
-    assert.equal((await fetch(`${base}/today`, { redirect: 'manual' })).status, 301);
-    for (const route of ['/unknown-route/', '/v2/nonexistent/', '/docs/KATOVIA_2_EPIC_0_ANALYSIS.md', '/tanitim/katovia-tanitim.html', '/.git/config', '/d/example', '/p/example']) assert.equal((await fetch(base + route)).status, 404);
-    const missing = await fetch(`${base}/v2/nonexistent/`);
-    assert.match(await missing.text(), /404 \/ KATOVIA/);
-    const home = await (await fetch(base + '/')).text();
-    assert.match(home, /data-daily-mount/);
-    assert.match(home, /rel="canonical" href="https:\/\/katovia.com\/"/);
-    assert.doesNotMatch(home, /noindex|\/v2\//);
-    for (const file of manifest.files.filter((file) => file.path !== 'index.html')) {
-      const response = await fetch(base + '/' + file.path);
-      assert.equal(response.status, 200, file.path);
-      assert.deepEqual(Buffer.from(await response.arrayBuffer()), await readFile(resolve(repoRoot, file.path)), file.path);
+    for (const route of retired) {
+      const response = await fetch(base + route);
+      assert.equal(response.status, 404, route);
+      assert.match(await response.text(), /404 \/ KATOVIA/);
     }
-  } finally { await new Promise((done) => server.close(done)); }
+    assert.equal((await fetch(base + '/today', { redirect: 'manual' })).status, 301);
+    for (const file of ['CNAME', 'app-ads.txt']) assert.deepEqual(await readFile(resolve(distRoot, file)), await readFile(resolve(repoRoot, file)));
+  } finally { await new Promise(done => server.close(done)); }
 });

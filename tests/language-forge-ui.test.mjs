@@ -29,7 +29,7 @@ test('public static route, CREATE discoverability, canonical/schema/sitemap foll
  const entry=creations[0];assert.equal(entry.route,'/create/language-forge/');
  const html=await readFile('dist/create/language-forge/index.html','utf8');assert.equal((html.match(/<h1\b/g)||[]).length,1);assert.match(html,/<link rel="canonical" href="https:\/\/katovia.com\/create\/language-forge\/">/);assert.match(html,/content="index, follow"/);
  const schema=JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)/)[1]);assert.equal(schema['@type'],'WebApplication');assert.equal(schema.name,'Language Forge');assert.equal(schema.isAccessibleForFree,true);assert.deepEqual(schema.inLanguage,['en','tr']);assert.equal(schema.aggregateRating,undefined);
- assert.ok((await readFile('dist/create/index.html','utf8')).includes('data-forge-card'));assert.ok((await readFile('dist/create/index.html','utf8')).includes('data-creator'));
+ assert.ok((await readFile('dist/create/index.html','utf8')).includes('data-forge-card'));assert.ok(!(await readFile('dist/create/index.html','utf8')).includes('data-creator'));
  assert.ok((await readFile('dist/sitemap.xml','utf8')).includes('<loc>https://katovia.com/create/language-forge/</loc>'));
  assert.match(html,/data-forge-fallback/);assert.match(html,/<form data-forge-form hidden>/);
  for(const text of [forgeMessages.en['forge.hero'],forgeMessages.en['forge.meta']])assert.ok(html.includes(text));

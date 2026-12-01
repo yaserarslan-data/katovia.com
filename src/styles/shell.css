@@ -47,7 +47,6 @@
 .placeholder { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding-block: var(--space-6); display: flex; align-items: center; justify-content: space-between; gap: var(--space-5); margin-bottom: var(--space-7); }
 .placeholder p { max-width: var(--reading-width); font-size: var(--text-sm); }
 .section-page { min-height: 65svh; }
-.legacy-note { margin-bottom: var(--space-6); font-size: var(--text-sm); }
 .site-footer { border-top: 1px solid var(--border); padding-block: var(--space-6) max(var(--space-6), env(safe-area-inset-bottom)); }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-5); }
 .footer-link { display: inline-flex; align-items: center; font-size: var(--text-sm); color: var(--muted); }
@@ -83,6 +82,6 @@
   .hero h1 { font-size: clamp(3rem, 14vw, 4.8rem); }
 }
 
-.catalog-group{margin-block:var(--space-7)}.collection-link{margin-top:1.25rem}.catalog-note{color:var(--muted);margin-top:auto;padding-top:1rem}.home-create-grid{margin-top:1.5rem}.home-create-grid .section-card:first-child{border-color:var(--accent)}.experience-help{margin-block:1.5rem}.experience-help summary{cursor:pointer;min-height:44px;padding-block:.75rem}
+.catalog-group{margin-block:var(--space-7)}.collection-link{margin-top:1.25rem}.home-create-grid{margin-top:1.5rem}.home-create-grid .section-card:first-child{border-color:var(--accent)}.experience-help{margin-block:1.5rem}.experience-help summary{cursor:pointer;min-height:44px;padding-block:.75rem}
 
-[aria-labelledby="related-products"] .section-card{gap:.75rem;padding:1rem}[aria-labelledby="related-products"] .section-card h3{font-size:1.1rem}
+.game-thumbnail { display:block; width:100%; height:auto; aspect-ratio:1200/630; object-fit:cover; border-radius:var(--radius-sm); }

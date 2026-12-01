@@ -36,12 +36,12 @@ test('fallback/interpolation is safe, debug friendly and dictionaries have parit
   assert.deepEqual(Object.keys(messages.tr).sort(), Object.keys(messages.en).sort());
   for (const locale of ['tr', 'en']) for (const value of Object.values(messages[locale])) assert.ok(typeof value === 'string' && value.length);
   assert.match(messages.tr['game.quality.INCREDIBLE'], /İ/);
-  assert.match(messages.tr['section.create.note'], /ı/);
+  assert.match(messages.tr['section.create.note'], /oluştur/);
   const intl = createI18n({ backend: { get: () => 'tr', set: () => true } });
   assert.equal(intl.number(1.5), '1,5'); assert.ok(intl.date(new Date('2026-10-04T00:00:00Z')).includes('2026'));
 });
 
-test('every generated v2 UI key resolves in both dictionaries', async () => {
+test('every generated UI key resolves in both dictionaries', async () => {
   for (const route of ['home', ...sections.map((section) => section.id)]) {
     const html = await readFile(`site/${route === 'home' ? '' : route + '/'}index.html`, 'utf8');
     for (const match of html.matchAll(/data-i18n(?:-label|-content)?="([^"]+)"/g)) {

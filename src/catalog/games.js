@@ -5,7 +5,6 @@ const games = [
   ['i-was-born-to-be-great','1.1','I Was Born to Be Great — Complete Edition','Follow Ren through six chapters of cinematic action.','Ren’in altı bölümlük sinematik aksiyon hikâyesini oyna.','keyboard'],
   ['sorting-error','0.1','Sorting Error','Sort parcels by the rules in this three-shift arcade prototype.','Üç vardiyalık arcade prototipinde paketleri kurallara göre ayır.','prototype'],
   ['the-liquor-ledger','0.4','The Liquor Ledger','Mix drinks and run a shop at your own pace in this prototype.','Bu prototipte kendi hızında içecek hazırla ve dükkânını işlet.','prototype'],
-  ['port-404-8','1.3-rc1','PORT 404//8','Investigate eight apartments in an atmospheric interactive story.','Atmosferik bir interaktif hikâyede sekiz daireyi araştır.','desktop'],
 ];
 export const hostedGames = Object.freeze(games.map(([id,version,title,, , input]) => ({
   id, version, title, input, type:'play', owner:'play', game:true, route:`/play/${id}/`,

@@ -2,7 +2,6 @@ import { translate } from '../../i18n/index.js';
 const escape=text=>String(text).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const text=(id,tag='span',attrs='')=>`<${tag} data-i18n="forge.${id}" ${attrs}>${escape(translate('en',`forge.${id}`))}</${tag}>`;
 const select=(name,label,values)=>`<label>${text(label)}<select data-forge-${name}>${values.map(([value,key])=>`<option value="${value}" data-i18n="forge.${key}">${escape(translate('en',`forge.${key}`))}</option>`).join('')}</select></label>`;
-export function forgeCard(){return `<section class="section-grid"><a class="section-card" href="/create/language-forge/" data-forge-card><div class="section-card-top"><span class="eyebrow">LANGUAGE FORGE</span><span aria-hidden="true">↗</span></div>${text('hero','h2')}${text('cardDescription','p')}${text('cardCta','span','class="pill"')}</a></section>`;}
 export function forgeMarkup(){return `<div class="forge" data-forge>
   ${text('fallback','p','data-forge-fallback')}
   <section data-forge-restore hidden>${text('restore','p')}<button type="button" class="button button-accent" data-forge-resume>${text('resume')}</button><button type="button" class="button" data-forge-fresh>${text('new')}</button></section>

@@ -84,22 +84,9 @@ test('reduced motion disables transitions; navigation works without JS', async (
   const plain = await context.newPage();
   await plain.goto('http://127.0.0.1:4173/');
   await expect(plain.getByRole('navigation')).toBeVisible();
-  await plain.getByRole('navigation').getByRole('link', { name: 'TOOLS', exact: true }).click();
-  await expect(plain.getByRole('heading', { level: 1 })).toHaveText('Small tasks. Clean solutions.');
+  await plain.getByRole('navigation').getByRole('link', { name: 'PLAY', exact: true }).click();
+  await expect(plain.getByRole('heading', { level: 1 })).toHaveText('Make room for curiosity.');
   await context.close();
-});
-
-test('root index and old bookmarks show new shell; legacy QR generator remains functional', async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 844 });
-  for (const hash of ['ana-sayfa', 'uygulamalar', 'laboratuvar', 'oyunlar', 'kodlar', 'gizlilik', 'iletisim']) {
-    await page.goto(`/index.html#${hash}`);
-    await expect(page.locator('[data-daily-mount]')).toBeVisible();
-    await expect(page.locator('h1')).toHaveText('PLAYSOMETHING.');
-  }
-  await page.goto('/laboratuvar/qr-kod-olusturucu.html');
-  await page.locator('#link-url').fill('https://katovia.com/');
-  await page.getByRole('button', { name: /QR.*Oluştur/i }).click();
-  await expect(page.locator('#download-button')).toBeEnabled();
 });
 
 test('unknown artifact route is a real 404', async ({ page }) => {

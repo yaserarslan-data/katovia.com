@@ -1,12 +1,12 @@
-const eventNames = new Set(['tool_opened', 'play_experience_opened', 'home_view', 'daily_view', 'page_view', 'game_start', 'game_complete', 'share_opened', 'share_completed', 'share_cancelled', 'share_failed', 'duel_created', 'duel_opened', 'duel_completed', 'rematch_clicked', 'creator_started', 'creator_published', 'creation_opened', 'tool_opened', 'returning_user', 'daily_streak']);
+const eventNames = new Set(['play_experience_opened', 'home_view', 'daily_view', 'page_view', 'game_start', 'game_complete', 'share_opened', 'share_completed', 'share_cancelled', 'share_failed', 'duel_created', 'duel_opened', 'duel_completed', 'rematch_clicked', 'returning_user', 'daily_streak']);
 const enumFields = {
   mode: new Set(['daily', 'practice', 'duel']),
   channel: new Set(['native', 'clipboard', 'manual']),
   outcome: new Set(['handoff', 'copied', 'cancelled', 'failed']),
   status: new Set(['available', 'planned', 'legacy']),
 };
-const idFields = new Set(['route_key', 'experience_id', 'game_id', 'game_version', 'template_id', 'tool_slug', 'app_version']);
-const numberFields = new Set(['schema_version', 'duration_bucket', 'score_bucket', 'question_count_bucket', 'days_since_bucket', 'streak_bucket']);
+const idFields = new Set(['route_key', 'experience_id', 'game_id', 'game_version', 'template_id', 'app_version']);
+const numberFields = new Set(['schema_version', 'duration_bucket', 'score_bucket', 'days_since_bucket', 'streak_bucket']);
 
 // No provider, persistence, identity or network. Unknown fields are discarded.
 // Allowed IDs are application-owned constants, never user-supplied strings.

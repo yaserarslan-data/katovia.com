@@ -39,7 +39,7 @@ test('storage rejects values JSON cannot encode', () => {
   for (const value of [undefined, circular, 1n]) assert.equal(store.set('x', value), false);
 });
 test('analytics ignores PII, raw URLs, free text and unknown events', () => {
-  assert.deepEqual(sanitizeEvent('home_view', { route_key: 'home', email: 'person@example.org', url: 'https://example.org/private', score_bucket: 3, title: 'Personal quiz', channel: 'email' }), { eventName: 'home_view', payload: { route_key: 'home', score_bucket: 3 } });
+  assert.deepEqual(sanitizeEvent('home_view', { route_key: 'home', email: 'person@example.org', url: 'https://example.org/private', score_bucket: 3, title: 'Personal score', channel: 'email' }), { eventName: 'home_view', payload: { route_key: 'home', score_bucket: 3 } });
   assert.equal(track('unknown', {}), false);
   assert.equal(track('home_view', {}), true);
   assert.deepEqual(sanitizeEvent('share_completed', { outcome: 'handoff', channel: 'native', duration_bucket: -1 }), { eventName: 'share_completed', payload: { outcome: 'handoff', channel: 'native' } });
@@ -47,7 +47,7 @@ test('analytics ignores PII, raw URLs, free text and unknown events', () => {
 test('share input validates protocol, credentials and payload size', () => {
   for (const url of ['javascript:alert(1)', 'data:text/html,a', 'https://name:secret@example.org/', '/relative']) assert.throws(() => createTextPayload({ url }));
   assert.throws(() => createTextPayload({ text: 'a'.repeat(4001) }));
-  assert.deepEqual(createTextPayload({ text: 'KATOVIA #001', url: 'https://katovia.com/v2/today/' }), { title: 'Katovia', text: 'KATOVIA #001', url: 'https://katovia.com/v2/today/' });
+  assert.deepEqual(createTextPayload({ text: 'KATOVIA #001', url: 'https://katovia.com/today/' }), { title: 'Katovia', text: 'KATOVIA #001', url: 'https://katovia.com/today/' });
 });
 test('native share handoff and cancellation are distinct; cancellation does not copy', async () => {
   assert.equal(supportsWebShare({}), false);

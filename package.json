@@ -6,7 +6,7 @@
   "engines": { "node": ">=22.12.0" },
   "scripts": {
     "dev": "node scripts/generate-pages.mjs && vite --host 127.0.0.1",
-    "build": "node scripts/generate-pages.mjs && vite build && node scripts/preserve-legacy.mjs && node scripts/check-artifact.mjs && node scripts/asset-sizes.mjs",
+    "build": "node scripts/generate-pages.mjs && vite build && node scripts/copy-static.mjs && node scripts/check-artifact.mjs && node scripts/asset-sizes.mjs",
     "preview": "node scripts/serve.mjs",
     "check": "node scripts/generate-pages.mjs --check && node --test tests/*.test.mjs",
     "test": "npm run check && playwright test",
