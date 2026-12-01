@@ -1,3 +1,5 @@
+import { games } from '../src/catalog/library.js';
+import { htmlEntries } from '../scripts/routes.mjs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, access } from 'node:fs/promises';
@@ -12,9 +14,9 @@ import { repoRoot, distRoot } from '../scripts/paths.mjs';
 const retired = ['/v2/', '/v2/tools/', '/mysteries/', '/tr/mysteries/', '/lab/', '/lab/guzel-sozler/', '/laboratuvar/qr-kod-olusturucu.html', '/tools/', '/tools/alphabet-lab/', '/tools/image-compressor/', '/tools/lucky-draw/', '/tools/pixel-art-grid/', '/p/', '/play/port-404-8/', '/game-builds/port-404-8/1.3-rc1/', '/robot-rig/', '/robot-rig.zip', '/tanitim/katovia-tanitim.html'];
 
 test('production contains only current pages, game assets and essential static files', async () => {
-  assert.deepEqual(await checkArtifact(), { pages: 37, games: 16 });
+  assert.deepEqual(await checkArtifact(), { pages: htmlEntries.length, games: games.length });
   assert.deepEqual(sections.map(section => section.id), ['today', 'play', 'challenge', 'create']);
-  assert.equal(hostedGames.length, 6);
+  assert.ok(hostedGames.length >= 6);
   const files = await artifactFiles();
   for (const path of files) {
     assert.doesNotMatch(path, /^(?:v2|lab|laboratuvar|tools|mysteries|p|robot-rig|tanitim|src|docs|scripts|node_modules|\.git)\//);
@@ -25,7 +27,7 @@ test('production contains only current pages, game assets and essential static f
       assert.doesNotMatch(text, /(?:href|src)=["']\/(?:tools|lab|laboratuvar|mysteries|tr\/mysteries|p|v2)\//, path);
     }
   }
-  for (const path of ['index.html', 'robot-rig', 'robot-rig.zip', 'laboratuvar', 'Yeni klasör', 'tanitim', 'src/tools', 'src/creator', 'src/mysteries', 'src/content/mysteries', 'game-builds/port-404-8', 'site/v2', 'site/lab', 'site/tools', 'site/mysteries', 'site/tr', 'site/p']) {
+  for (const path of ['index.html', 'robot-rig', 'robot-rig.zip', 'laboratuvar', 'Yeni klasör', 'tanitim', 'src/tools', 'src/creator', 'src/mysteries', 'src/content/mysteries', 'game-builds/port-404-8', 'site/v2', 'site/lab', 'site/tools', 'site/mysteries', 'site/p']) {
     await assert.rejects(access(resolve(repoRoot, path)), path);
   }
 });

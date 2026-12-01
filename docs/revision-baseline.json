@@ -1,0 +1,408 @@
+{
+  "source": "92464be9def926ac7d2095e9866100fc3fe812fe",
+  "pages": [
+    {
+      "path": "404.html",
+      "canonical": null,
+      "title": "404 — Katovia",
+      "description": null,
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "challenge/index.html",
+      "canonical": "https://katovia.com/challenge/",
+      "title": "CHALLENGE — Katovia",
+      "description": "One score. One link. A new challenge.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "create/index.html",
+      "canonical": "https://katovia.com/create/",
+      "title": "CREATE — Katovia",
+      "description": "Build your own language with Language Forge.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "create/language-forge/index.html",
+      "canonical": "https://katovia.com/create/language-forge/",
+      "title": "Language Forge — Constructed Language Builder | Katovia",
+      "description": "Create a constructed language with consistent sounds, grammar, a core dictionary and example sentences.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "d/index.html",
+      "canonical": "https://katovia.com/d/",
+      "title": "Reaction Duel — Challenge a friend | Katovia",
+      "description": "Beat your friend’s reaction time, get a result and rematch. Casual and measured on your device.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "game-builds/approve-or-deny/1.1/index.html",
+      "canonical": null,
+      "title": "APPROVE OR DENY — KATOVIA",
+      "description": "Ten applications. One rubber stamp. Check the paperwork, follow absurd rules, and work your way through 20 short shifts. A KATOVIA game.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "game-builds/how-fast-can-you-type/0.2/index.html",
+      "canonical": null,
+      "title": "How Fast Can You Type? — KATOVIA",
+      "description": "Twenty typing challenges. Find your rhythm, build your speed, and chase your next personal best. A KATOVIA keyboard arcade game.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "game-builds/i-was-born-to-be-great/1.1/index.html",
+      "canonical": null,
+      "title": "I WAS BORN TO BE GREAT | KATOVIA",
+      "description": null,
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "game-builds/night-shift-0300/1.1/index.html",
+      "canonical": null,
+      "title": "NIGHT SHIFT: 03:00 — Complete Edition | KATOVIA",
+      "description": "Seven nights. Twelve cameras. Nothing should move after midnight. A psychological CCTV horror game by KATOVIA.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "game-builds/sorting-error/0.1/index.html",
+      "canonical": null,
+      "title": "SORTING ERROR // KATOVIA",
+      "description": null,
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "game-builds/the-liquor-ledger/0.4/index.html",
+      "canonical": null,
+      "title": "The Liquor Ledger",
+      "description": "A cozy, untimed drink-crafting and shopkeeping game.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "index.html",
+      "canonical": "https://katovia.com/",
+      "title": "Katovia — Play something",
+      "description": "Daily mini games, interactive experiences and Language Forge. Play, build a language and challenge a friend.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/approve-or-deny/index.html",
+      "canonical": "https://katovia.com/play/approve-or-deny/",
+      "title": "Approve or Deny | Katovia",
+      "description": "Check applications and decide who gets approved across 20 shifts.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/bubble-pop/index.html",
+      "canonical": "https://katovia.com/play/bubble-pop/",
+      "title": "Bubble Pop – Free Online Bubble Game | Katovia Games",
+      "description": "Pop colorful floating bubbles, enjoy gentle sounds or challenge yourself in a 30-second free browser game.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/firefly-garden/index.html",
+      "canonical": "https://katovia.com/play/firefly-garden/",
+      "title": "Firefly Garden | Katovia Games",
+      "description": "Explore a magical night garden, attract glowing fireflies and watch them dance among gently swaying flowers.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/how-fast-can-you-type/index.html",
+      "canonical": "https://katovia.com/play/how-fast-can-you-type/",
+      "title": "How Fast Can You Type? | Katovia",
+      "description": "Test your speed and accuracy in 20 English typing exercises.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/i-was-born-to-be-great/index.html",
+      "canonical": "https://katovia.com/play/i-was-born-to-be-great/",
+      "title": "I Was Born to Be Great — Complete Edition | Katovia",
+      "description": "Follow Ren through six chapters of cinematic action.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/index.html",
+      "canonical": "https://katovia.com/play/",
+      "title": "PLAY — Katovia",
+      "description": "Particle Universe, Pixel Piano and Koi Pond. Touch, explore and make a tiny moment of your own.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/koi-pond/index.html",
+      "canonical": "https://katovia.com/play/koi-pond/",
+      "title": "Koi Pond — Calm Interactive Fish Experience | Katovia",
+      "description": "Take a moment. Touch the water, feed the fish and explore a calm pond.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/liquid-colors/index.html",
+      "canonical": "https://katovia.com/play/liquid-colors/",
+      "title": "Liquid Colors – Free Online Fluid Art Simulator | Katovia Games",
+      "description": "Mix flowing colors, create swirling patterns and make your own fluid art in a free relaxing browser experience.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/night-shift-0300/index.html",
+      "canonical": "https://katovia.com/play/night-shift-0300/",
+      "title": "Night Shift: 03:00 | Katovia",
+      "description": "Watch the CCTV feeds and report anomalies across seven nights.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/particle-universe/index.html",
+      "canonical": "https://katovia.com/play/particle-universe/",
+      "title": "Particle Universe — Interactive Canvas Toy | Katovia",
+      "description": "A tiny universe made of light. Touch, attract, scatter and shape your own orbit.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/pixel-piano/index.html",
+      "canonical": "https://katovia.com/play/pixel-piano/",
+      "title": "Pixel Piano — Interactive Music Toy | Katovia",
+      "description": "Touch and hear colors. Make a tiny melody with pentatonic notes and pixel ripples.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/rainy-window/index.html",
+      "canonical": "https://katovia.com/play/rainy-window/",
+      "title": "Rainy Window – Free Online Rain Simulator | Katovia Games",
+      "description": "Watch rain slide down a window, draw on misted glass and unwind with a free interactive rain simulator.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/sand-box/index.html",
+      "canonical": "https://katovia.com/play/sand-box/",
+      "title": "Sand Box – Free Falling Sand Game | Katovia Games",
+      "description": "Experiment with falling sand, water, fire, oil and plants in a free interactive pixel physics sandbox.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/snow-globe/index.html",
+      "canonical": "https://katovia.com/play/snow-globe/",
+      "title": "Snow Globe | Katovia Games",
+      "description": "Shake a miniature winter world, watch the snow swirl and settle, and enjoy peaceful snowy landscapes.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/sorting-error/index.html",
+      "canonical": "https://katovia.com/play/sorting-error/",
+      "title": "Sorting Error | Katovia",
+      "description": "Sort parcels by the rules in this three-shift arcade prototype.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/star-maker/index.html",
+      "canonical": "https://katovia.com/play/star-maker/",
+      "title": "Star Maker – Create Your Own Constellations | Katovia Games",
+      "description": "Create your own night sky, connect glowing stars into constellations and enjoy a peaceful free browser game.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/the-liquor-ledger/index.html",
+      "canonical": "https://katovia.com/play/the-liquor-ledger/",
+      "title": "The Liquor Ledger | Katovia",
+      "description": "Mix drinks and run a shop at your own pace in this prototype.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/virtual-aquarium/index.html",
+      "canonical": "https://katovia.com/play/virtual-aquarium/",
+      "title": "Virtual Aquarium – Free Online Fish Game | Katovia Games",
+      "description": "Feed colorful fish and explore a peaceful underwater world in a free interactive virtual aquarium.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/virtual-lava-lamp/index.html",
+      "canonical": "https://katovia.com/play/virtual-lava-lamp/",
+      "title": "Virtual Lava Lamp – Free Online Relaxing Game | Katovia Games",
+      "description": "Watch colorful wax blobs rise and merge, adjust the heat and create your own relaxing virtual lava lamp.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "play/zen-garden/index.html",
+      "canonical": "https://katovia.com/play/zen-garden/",
+      "title": "Virtual Zen Garden — Free Sand Raking Game | Katovia Games",
+      "description": "Rake sand, arrange stones and create peaceful patterns in a free interactive Zen garden. Play in your browser on desktop or mobile.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "today/index.html",
+      "canonical": "https://katovia.com/today/",
+      "title": "TODAY — Katovia",
+      "description": "Stop at 5.00, remember glowing cells and react to the signal. Three Daily games with your own daily results.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "tr/play/bubble-pop/index.html",
+      "canonical": "https://katovia.com/tr/play/bubble-pop/",
+      "title": "Baloncuk Patlat – Ücretsiz Baloncuk Oyunu | Katovia Games",
+      "description": "Renkli baloncukları patlat, hafif seslerin tadını çıkar veya ücretsiz tarayıcı oyununda 30 saniyelik yarışa katıl.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "tr/play/firefly-garden/index.html",
+      "canonical": "https://katovia.com/tr/play/firefly-garden/",
+      "title": "Ateş Böceği Bahçesi | Katovia Games",
+      "description": "Büyülü bir gece bahçesini keşfet, parlayan ateş böceklerini kendine çek ve salınan çiçekler arasında dans edişlerini izle.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "tr/play/liquid-colors/index.html",
+      "canonical": "https://katovia.com/tr/play/liquid-colors/",
+      "title": "Liquid Colors – Online Renk ve Akışkan Simülasyonu | Katovia Games",
+      "description": "Renkleri karıştır, girdaplar yarat ve kendi akışkan sanat eserini oluştur. Ücretsiz, tarayıcıda oynanan rahatlatıcı deneyim.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "tr/play/rainy-window/index.html",
+      "canonical": "https://katovia.com/tr/play/rainy-window/",
+      "title": "Yağmurlu Pencere – Ücretsiz Yağmur Simülasyonu | Katovia Games",
+      "description": "Camdan akan yağmur damlalarını izle, buğulu cama çizim yap ve ücretsiz interaktif yağmur simülasyonunun keyfini çıkar.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "tr/play/sand-box/index.html",
+      "canonical": "https://katovia.com/tr/play/sand-box/",
+      "title": "Sand Box – Ücretsiz Kum ve Element Oyunu | Katovia Games",
+      "description": "Ücretsiz piksel fiziği oyununda kum, su, ateş, yağ ve bitkilerle deneyler yap.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "tr/play/snow-globe/index.html",
+      "canonical": "https://katovia.com/tr/play/snow-globe/",
+      "title": "Kar Küresi | Katovia Games",
+      "description": "Minyatür bir kış dünyasını salla, uçuşan karları izle ve huzurlu kış manzaralarının tadını çıkar.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "tr/play/star-maker/index.html",
+      "canonical": "https://katovia.com/tr/play/star-maker/",
+      "title": "Yıldız Tasarımcısı – Kendi Takımyıldızını Oluştur | Katovia Games",
+      "description": "Kendi gece gökyüzünü oluştur, parlayan yıldızları takımyıldızlarına bağla ve ücretsiz, huzurlu bir tarayıcı oyununun keyfini çıkar.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "tr/play/virtual-aquarium/index.html",
+      "canonical": "https://katovia.com/tr/play/virtual-aquarium/",
+      "title": "Sanal Akvaryum – Ücretsiz Balık Oyunu | Katovia Games",
+      "description": "Renkli balıkları besle ve ücretsiz sanal akvaryumunda huzurlu su altı dünyasını keşfet.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "tr/play/virtual-lava-lamp/index.html",
+      "canonical": "https://katovia.com/tr/play/virtual-lava-lamp/",
+      "title": "Sanal Lav Lambası – Ücretsiz Rahatlatıcı Oyun | Katovia Games",
+      "description": "Renkli lav kütlelerini izle, sıcaklığı ayarla ve kendi rahatlatıcı lav lambanı oluştur.",
+      "verification": [],
+      "tracking": []
+    },
+    {
+      "path": "tr/play/zen-garden/index.html",
+      "canonical": "https://katovia.com/tr/play/zen-garden/",
+      "title": "Sanal Zen Bahçesi — Ücretsiz Kum Çizme Oyunu | Katovia Games",
+      "description": "Kum üzerinde desen çiz, taşları yerleştir ve huzurlu bir bahçe oluştur. Ücretsiz, telefonda ve bilgisayarda tarayıcıdan oyna.",
+      "verification": [],
+      "tracking": []
+    }
+  ],
+  "protectedHashes": {
+    "src/core/storage.js": "36001caf2f13bb534a435b6a6f8b88fd5695cb0f9b6c02d10efb8a07b46ced9b",
+    "src/engines/daily.js": "a889513472e3b1416e07dcaf62ee263b957a74009a230ce73d99133b8e5cdeb2",
+    "src/duel/model.js": "07f11868945c92e9da743cd24abfa5208df966261de705292005c19a902abe52",
+    "src/games/memory-grid/logic.js": "7daeca2b04e8a04e716230d9c9182a5cc11e55d1a8759feb9bb67df7fc192893",
+    "src/games/memory-grid/mount.js": "feb2615313d90b2065fa09e0d7cf97936a10825e0827ec8fafebfdee9f077f4f",
+    "src/games/reaction/logic.js": "7bd5f1945fc41d287e63e40da6e7b7c6d5592893a3e11c2a1e2b80a12b87d540",
+    "src/games/reaction/mount.js": "f21c1e45308b2b4fc0c99efb59da37af69c85250c280f858e281bc2c078e8f9f",
+    "src/games/stop-at-five/config.js": "b02cc17237b78a0a43fcdf824e8f4fea1db3fb25b5b682e37b6bf7bdb64c7c44",
+    "src/games/stop-at-five/logic.js": "01397a3d065bb0c378b7d24269a27d08e6bec1fe5c519400c75b4abf7e08906b",
+    "src/games/stop-at-five/markup.js": "f5c3632f484828d4369ea383b89ebb088f6c2227e26995b47326ce2c4367f146",
+    "src/games/stop-at-five/mount.js": "d91375a85d73de7c6c61a63ddc2824dabc9356f5b0d8bcc358cf23be179f38aa",
+    "src/games/stop-at-five/share.js": "750bcc8d990cac3e5f3e4d00412ffc5d40deca06234ca2c08ee8435e7f9587b8",
+    "src/standalone-games/bubble-pop/assets/bubble.js": "d34e4ff3778759b000f2f726b259d383ef654f0fe517a56cfe9210d1dca59912",
+    "src/standalone-games/firefly-garden/assets/firefly.js": "a94b2227e7e54b7973015dd5431e86a4f24db8a16c7b80e799fde811db1b636f",
+    "src/standalone-games/liquid-colors/assets/liquid.js": "22b21b32dea69b45ea0c17df3689ec7940763a9bbcecaa12ae01a4415cbb95b6",
+    "src/standalone-games/rainy-window/assets/rain.js": "a7ac98520a3279e46b2936918c1180927f888f4db59c7786bd2d9d51cff7a87d",
+    "src/standalone-games/sand-box/assets/sand.js": "652b463f5dbe619734bdef492c6e0f43c367be6a07716cdda6090172683b4811",
+    "src/standalone-games/snow-globe/assets/snow.js": "03b7b5e7c35fcedfc7ddec16a121f684acb69c23c28bab7644b53f91b4c0afc9",
+    "src/standalone-games/star-maker/assets/star.js": "1a61708a0e4614331ee6f061226b63c0eddaaff3800a7c88bb5e33885180fa99",
+    "src/standalone-games/virtual-aquarium/assets/aquarium.js": "236fd73a14ff7777903bc180dab658e60de104bc81a477b20290b164fc45a939",
+    "src/standalone-games/virtual-lava-lamp/assets/lava.js": "191b64273324c4aed4852fe4054fc9d8dca3abb1fd93f36d773c7de433d80e13",
+    "src/standalone-games/zen-garden/assets/zen.js": "3700150bc0b41e145d9a61c111629939c0f70bf6ecbc7c9dbc46b4382e0886a4",
+    "src/language-forge/CONTRACT.md": "4849b5352807d01030e69a5a5f0ac51695b5995483f7abf6842ef659127a8a8b",
+    "src/language-forge/GRAMMAR-CONTRACT.md": "ddd64d6006b1368ec619f954ac5d04c7c130149af4798d03484542de1315586f",
+    "src/language-forge/model.js": "833cbfa212d0c138b7d5370f9fe00544a76ce7e35f8012759328b35922d55abc",
+    "src/language-forge/data/concepts.js": "c7e545ac87a4f3678599ee3604e842b87fa2b9c821b7957befb256637eec684d",
+    "src/language-forge/data/grammar.js": "9b00896d9839693b50373d04709d934d745bfdba0d1dea6d5ef19f68adb80790",
+    "src/language-forge/data/presets.js": "1c06724fae046a79fd710a764843b7d98608bfdd5a3f54f6da48894fc9faafd4",
+    "src/language-forge/presentation/grammar.js": "566e10839f76f1bcc2666e8e914bd8c24f952d0ed919cb4c76005d4c7e462786",
+    "src/language-forge/project/codec.js": "3b0bd3e25123428aa163b18699f77ed70e38c20fc376a86cdcb67468d3af8561",
+    "src/language-forge/project/model.js": "d7e01ce3069b4a16e7b7166195bd63b952b6f4c1e4bbc82a30ea06da7856f598",
+    "src/language-forge/project/reconstruct.js": "be5aaddee4c0d3873d8b34a9a2a2bbbcfced8f715059944a688de63dc31c5fb7",
+    "src/language-forge/project/storage.js": "d10cee9b2db96d5e4aeea5d5956b8397be2f4c53e186ed3818da60d219bfc8be",
+    "src/language-forge/ui/client.js": "06ad7da314ff4c7ae71a69ab1c0bf16588a92a0326771d931417732fc48b9fec",
+    "src/language-forge/ui/markup.js": "dbed1f997bc508e78fe1dbeffff8abd2b1f76f59a420fe7cacf8c1fcf6584689",
+    "src/language-forge/ui/messages.js": "84580812ee0e22ab3c6a2b476cd9c0905b720bd5575e1fde2345e059a5400231",
+    "src/language-forge/ui/model.js": "e634fd4283dfbba2a103dbf8f59f6351b6a850106c9a7aec7ac790de9984fe73",
+    "src/language-forge/ui/project-messages.js": "e8aa2fe5ac1479b398864a26dedb7975a0f83dc77950c18d938f2ad68816829c",
+    "src/language-forge/ui/style.css": "4e109b4859c7438f52c8779a2a90f42e031096f84ec579d9c68b0cc40630e99b",
+    "src/language-forge/engine/v1/generate-language.js": "dfa3342b49ffcd3a7f8aee3e7c1912100c7d95742ded742c172d1ec56a3cced0",
+    "src/language-forge/engine/v1/language-name.js": "82c48862f223064ee3e4968d20560cbb2ea807ee4e25aae1fd7641359f167f03",
+    "src/language-forge/engine/v1/lexicon.js": "8a9f9111fdc2212b4568b5be4758f11a9daf76839ee402aa584ba4665b0b0aee",
+    "src/language-forge/engine/v1/phonology.js": "03abc5c7f97330b3a9feb3f527b8c303a6a8c285bd7c403de28ad1ad60f507b2",
+    "src/language-forge/engine/v1/random.js": "758a0fc31bdc2674eae874127c1c07ee10afe193133eec191f2af09e0cebdd22",
+    "src/language-forge/engine/v1/seed.js": "3d1b8935d7d8db59689c9efe2747f9d0b830e99d37f71e60b6377d1d2c8a34c0",
+    "src/language-forge/engine/v1/word.js": "3d808da248f2b3177ceb7e6cec91d62cc04b25a0641cc2ab30da39ba7a1e51c1",
+    "src/language-forge/engine/grammar/v1/errors.js": "e2bf4a42890c0f49ce5a9803185ec63ba818b723b10094760223ddfac22b552f",
+    "src/language-forge/engine/grammar/v1/generate-grammar.js": "e008fccd972b9bc1d80bdcd955200d47f68c9a3003d7d5a51241159f9d4a27da",
+    "src/language-forge/engine/grammar/v1/markers.js": "ebe615c0df7539c6dacd42e83573ba773f83967fc5e4279b92cc35ea5fce0211",
+    "src/language-forge/engine/grammar/v1/morphology.js": "8fc987fbdb55729f0fb1d7381134e869b1e28e6aa21ea421945d94fa3b147643",
+    "src/language-forge/engine/grammar/v1/sentence.js": "f02362db13309d7f6cfd5d6edf8df5c73773caf360200ef451f438fed4a4ff3e",
+    "src/core/analytics.js": "44b7a577fb90e652c0270fb7e73f11a0dd360a1ef97bf2addd0ae20a08ef6206",
+    "CNAME": "9547d197480d6c59cf62fc72f4a3be27690e01b58185a51ec13096e4c1fdc1fe",
+    "app-ads.txt": "2c6401a975ff09c06c8f61360100a26a7877d1e02be0422301aa15661012548e",
+    "scripts/game-build-manifest.json": "526e531f5a9145017890748a4e86b4aa0d302a1de655591e44627dc005d9e5e3"
+  },
+  "limitations": "Search Console was checked through the signed-in UI; account performance data stays in ignored local QA files. Existing active canonical URLs are preserved; retired content remains removed.",
+  "searchConsoleChecked": true
+}

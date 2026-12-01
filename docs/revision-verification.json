@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-01",
+  "scope": "Katovia Games catalog, bilingual design, SEO and performance revision; new intro excluded",
+  "catalogEntries": 23,
+  "htmlPages": 73,
+  "indexablePages": 70,
+  "checks": {
+    "unitAndArtifact": { "passed": 75, "failed": 0 },
+    "browser": { "passed": 58, "failed": 0 },
+    "shellAfterFinalLayoutFix": { "passed": 8, "failed": 0 },
+    "developmentServer": "passed",
+    "previousPublicUrlsAndCanonicals": "preserved",
+    "organicLandingPageTitles": "Koi Pond, Pixel Piano and Particle Universe preserved",
+    "protectedRuntimeAndStorageHashes": "unchanged",
+    "newGameWithoutLayoutChanges": "validated using an additional catalog entry",
+    "coverProvenance": "original code-authored SVG artwork; no third-party media or fonts"
+  },
+  "responsiveColumns": [
+    { "testedWidthPx": 390, "columns": 2 },
+    { "testedWidthPx": 768, "columns": 3 },
+    { "testedWidthPx": 1024, "columns": 4 },
+    { "testedWidthPx": 1366, "columns": 5 },
+    { "testedWidthPx": 1600, "columns": 6 }
+  ],
+  "initialHomeAssetsGzipBytes": { "javascript": 36538, "css": 6254 },
+  "allResponsiveCoverWebpBytes": 256968,
+  "laboratoryVitals": {
+    "method": "Three cold browser contexts per device on local production preview; PerformanceObserver LCP, CLS and Event Timing",
+    "mobile": {
+      "simulation": "4x CPU slowdown, 150ms RTT, 1.6Mbps download",
+      "lcpMs": [1480, 1256, 1280],
+      "cls": [0, 0, 0],
+      "largestObservedInteractionMs": [56, 48, 56]
+    },
+    "desktop": {
+      "simulation": "Local and unthrottled",
+      "lcpMs": [292, 132, 124],
+      "cls": [0, 0, 0],
+      "largestObservedInteractionMs": [16, 16, 16]
+    },
+    "limitation": "Laboratory interaction timings are not field INP. Search Console had insufficient field Core Web Vitals data at the time of review."
+  },
+  "publication": "Use scripts/publish-pages.py to verify the exact tested artifact against served production bytes. Detailed release hashes and account data remain in ignored local QA files."
+}

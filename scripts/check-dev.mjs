@@ -16,7 +16,7 @@ try {
   for (const route of ['/', ...sections.map(section => section.route), ...creations.map(entry => entry.route), '/game-builds/approve-or-deny/1.1/', ...standaloneGames.flatMap(game=>[game.route,game.trRoute]), ...standaloneGameFiles.filter(file=>!file.path.endsWith('.html')).map(file=>'/'+file.path)]) {
     const response = await fetch(base + route);
     if (response.status !== 200) throw new Error(`Dev ${route}: ${response.status}`);
-    if (route === '/' && !(await response.text()).includes('data-daily-mount')) throw new Error('Dev root shell missing');
+    if (route === '/' && !(await response.text()).includes('data-card-id')) throw new Error('Dev root shell missing');
   }
   if ((await fetch(base + '/v2/missing/')).status !== 404) throw new Error('Dev unexpectedly used SPA fallback');
   browser = await chromium.launch({ channel: process.env.PLAYWRIGHT_CHANNEL || 'chrome', headless: true });
@@ -26,7 +26,7 @@ try {
   await page.goto(base + '/');
   await page.waitForSelector('html.js', { timeout: 10000 });
   await page.locator('[data-menu-toggle]').click();
-  await page.getByRole('navigation').getByRole('link', { name: 'PLAY', exact: true }).click();
+  await page.locator('[data-navigation]').getByRole('link', { name: 'All Games', exact: true }).click();
   await page.waitForURL('**/play/');
   if (errors.length) throw new Error(errors.join('\n'));
   await page.goto(base + '/create/language-forge/');

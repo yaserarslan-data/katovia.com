@@ -2,12 +2,12 @@
 Credentials stay in memory. No hosting settings or billing changes are made.
 """
 from pathlib import Path
-import concurrent.futures, hashlib, json, os, subprocess, sys, urllib.request, urllib.error
+import concurrent.futures, hashlib, json, os, subprocess, sys, urllib.request, urllib.error, time
 ROOT=Path(__file__).resolve().parent.parent
 os.chdir(ROOT)
 os.environ['GIT_TERMINAL_PROMPT']='0'
 os.environ['GCM_INTERACTIVE']='never'
-FOLDER=ROOT/'.cache/releases/Games20261201'
+FOLDER=ROOT/'.cache/releases/Redesign20261201'
 FOLDER.mkdir(parents=True,exist_ok=True)
 PLAN=FOLDER/'plan.json'
 REPO='yaserarslan-data/katovia.com'
@@ -43,7 +43,12 @@ def payloads():
 def save(plan):PLAN.write_text(json.dumps(plan,indent=2)+'\n')
 def public(path,sha):
     request=urllib.request.Request(BASE_URL+path+'?release='+sha[:12],headers={'User-Agent':'Katovia-live-QA','Cache-Control':'no-cache'})
-    with opener.open(request,timeout=30) as response:return response.read()
+    for attempt in range(4):
+        try:
+            with opener.open(request,timeout=30) as response:return response.read()
+        except urllib.error.HTTPError as error:
+            if error.code not in [429,500,502,503,504] or attempt==3:raise
+            time.sleep(1+attempt)
 
 mode=sys.argv[1]
 if mode=='prepare':
@@ -61,10 +66,10 @@ if mode=='prepare':
         records.append(f'100644 blob {blob}\t{path}\n')
     git('update-index','--index-info',input=''.join(records).encode(),env=env)
     source=git('rev-parse','HEAD');tree=git('write-tree',env=env)
-    release=git('commit-tree',tree,'-p',base,input=f'Publish ten bilingual Katovia games and retire removed content\n\nTested source: {source}\nExact dist tree; 20 EN/TR game pages.\n'.encode())
+    release=git('commit-tree',tree,'-p',base,input=f'Publish the unified Katovia Games catalog and design revision\n\nTested source: {source}\nExact dist tree; 23 games with bilingual pages and original covers.\n'.encode())
     rollback=git('commit-tree',git('rev-parse',base+'^{tree}'),'-p',release,input=b'Restore previous Katovia production tree if publication verification fails\n')
-    git('update-ref','refs/heads/codex/katovia-games-20261201-release',release)
-    git('update-ref','refs/heads/codex/katovia-games-20261201-rollback',rollback)
+    git('update-ref','refs/heads/codex/katovia-games-redesign-release',release)
+    git('update-ref','refs/heads/codex/katovia-games-redesign-rollback',rollback)
     plan={'base':base,'source':source,'release':release,'rollback':rollback,'settings':config,'hashes':{p:digest(c) for p,c in data.items()},'status':'prepared'}
     save(plan)
     print(json.dumps({'status':'prepared','release':release,'files':len(data),'diff':git('diff','--shortstat',base,release)}))

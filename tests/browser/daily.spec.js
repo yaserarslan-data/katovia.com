@@ -25,7 +25,7 @@ async function finish(page, actualMs = 5070) {
 }
 
 test('home mouse play, hidden timer, saved result on refresh and dedicated TODAY', async ({ page }) => {
-  await fakeTime(page); await page.goto('/');
+  await fakeTime(page); await page.goto('/play/stop-at-five/');
   await page.locator('[data-game-action]').click();
   await expect(page.locator('[data-game-action]')).toHaveText('STOP');
   await expect(page.locator('[data-target-number]')).toHaveText('STOP AT 5.00');
@@ -58,7 +58,7 @@ test('keyboard exact score and native share; opt out of raw score', async ({ pag
 test.describe('touch', () => {
   test.use({ hasTouch: true });
   for (const width of [360, 390, 430]) test(`touch, CTA visibility, result and landscape at ${width}px`, async ({ page }, testInfo) => {
-    await page.setViewportSize({ width, height: 844 }); await fakeTime(page); await page.goto('/');
+    await page.setViewportSize({ width, height: 844 }); await fakeTime(page); await page.goto('/play/stop-at-five/');
     const button = page.locator('[data-game-action]'); const box = await button.boundingBox();
     expect(box.y + box.height).toBeLessThan(844); expect(box.height).toBeGreaterThanOrEqual(72);
     await button.tap(); await tick(page, 5980); await button.tap();

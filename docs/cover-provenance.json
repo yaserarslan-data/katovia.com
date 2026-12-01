@@ -1,0 +1,140 @@
+[
+  {
+    "id": "koi-pond",
+    "source": "src/covers/koi-pond.svg",
+    "sourceSha256": "e341f03e119d57c3156eb65193891bb7d7d4cc7095b6534738f950e1c72debda",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "particle-universe",
+    "source": "src/covers/particle-universe.svg",
+    "sourceSha256": "3fb84102f4ac326028b8eded97000537824e82723e01c9f41b39b53aa2268aa1",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "pixel-piano",
+    "source": "src/covers/pixel-piano.svg",
+    "sourceSha256": "47ceff709d2430bd4e11957722722a267c3c0fc0c5f58f2633edd102458f42d9",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "approve-or-deny",
+    "source": "src/covers/approve-or-deny.svg",
+    "sourceSha256": "8b61cf23dee9ea895e13ff06324503c44ff9f4752cdb1aada0eb6155fbcbf55e",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "how-fast-can-you-type",
+    "source": "src/covers/how-fast-can-you-type.svg",
+    "sourceSha256": "f0598c958d95d9962739ba7549073aac8f20f3b19bb3c809d098a17b781f088f",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "i-was-born-to-be-great",
+    "source": "src/covers/i-was-born-to-be-great.svg",
+    "sourceSha256": "6252305ca1cc79b962df9a1728b76a52dcb5a6d73fe07382d1fd3558cdde7082",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "night-shift-0300",
+    "source": "src/covers/night-shift-0300.svg",
+    "sourceSha256": "4ba3431f4da742995c24863076ce69f479f52712c3070beeef260eba2932383f",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "sorting-error",
+    "source": "src/covers/sorting-error.svg",
+    "sourceSha256": "a641580308d574ef7e6899634e3e33959d8e8f4589f5f9886d40cfa62532e91c",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "the-liquor-ledger",
+    "source": "src/covers/the-liquor-ledger.svg",
+    "sourceSha256": "9e53db2e4f35a090eea368f30dddf7327d7d4c47867ad796450eb2e3a1cbab74",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "zen-garden",
+    "source": "src/covers/zen-garden.svg",
+    "sourceSha256": "7ba8c158bd0818c4a2ef13d2ff46ed21cd6e9e8d7a43f286e4583cea955c0b20",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "liquid-colors",
+    "source": "src/covers/liquid-colors.svg",
+    "sourceSha256": "34acd59c90466435f0566b08d724e98e7dee4af2239ccc9908db856d5e4a3989",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "rainy-window",
+    "source": "src/covers/rainy-window.svg",
+    "sourceSha256": "6b21466ed13c87752c5ebd9c9871327bc368f776b6ee4072a26ebfa1cc9b6d11",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "sand-box",
+    "source": "src/covers/sand-box.svg",
+    "sourceSha256": "114f6e5fb3ea807ddc53771537474d4b29ee41c51f8ebefe8ab1f5b455fcc64e",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "star-maker",
+    "source": "src/covers/star-maker.svg",
+    "sourceSha256": "9a91e7eb62bc0812a693566408a8dcdbfe3fa244dbd1e73804939d4d6d4a96ef",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "bubble-pop",
+    "source": "src/covers/bubble-pop.svg",
+    "sourceSha256": "efae6a7e5fdf70300ca0a37e5a198916ac96fc3a44283350b33faa93ffea213c",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "virtual-aquarium",
+    "source": "src/covers/virtual-aquarium.svg",
+    "sourceSha256": "8162a0253e15d4b55203eb22c94e23abdf0a0fc1fcc96ae2d968c867d2bdcde0",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "virtual-lava-lamp",
+    "source": "src/covers/virtual-lava-lamp.svg",
+    "sourceSha256": "e004a3bd35b297943725cf00065025992acadc9d30f94bd946fe8bf087375ea6",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "snow-globe",
+    "source": "src/covers/snow-globe.svg",
+    "sourceSha256": "d3459c7547d90cb8f0851575bc000e9d65a52b8870f8869442633ba7b840ec8a",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "firefly-garden",
+    "source": "src/covers/firefly-garden.svg",
+    "sourceSha256": "e0e0736697c82b2815c312b8ed41c1b130fc897eeae2938276f03520be7e4ec6",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "stop-at-five",
+    "source": "src/covers/stop-at-five.svg",
+    "sourceSha256": "3df9f41cb2f47c112abba5e455803ae14e0b4ee33732b1ff6f24251c13d91a65",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "memory-grid",
+    "source": "src/covers/memory-grid.svg",
+    "sourceSha256": "4466b51aac6076aab30e3774c99858d65cdb3a8f6db772ffb2411ca4d9a4b174",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "reaction",
+    "source": "src/covers/reaction.svg",
+    "sourceSha256": "ab252019896b4829f64e7348068c1c68d97f0ed4cdb9373b09e72db4231f7e34",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  },
+  {
+    "id": "reaction-challenge",
+    "source": "src/covers/reaction-challenge.svg",
+    "sourceSha256": "1ec7fccdd55b07ed16ee9c38612fad4d6c0bbb66e5f504c4ccc33b48a032ee1d",
+    "origin": "Original SVG artwork authored in code for Katovia Games. No third-party images, fonts or external assets."
+  }
+]

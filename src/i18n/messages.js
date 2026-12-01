@@ -1,3 +1,5 @@
+import { libraryMessages } from '../catalog/library.js';
+import { platformMessages } from './platform.js';
 import { standaloneGameMessages } from '../catalog/standalone-games.js';
 import {gameShelfMessages} from '../catalog/games.js';
 import {forgeMessages} from '../language-forge/ui/messages.js';
@@ -5,6 +7,8 @@ import {forgeMessages} from '../language-forge/ui/messages.js';
 export const messages = {
   "en": {
     ...forgeMessages.en,
+    ...platformMessages.en,
+    ...libraryMessages.en,
     ...gameShelfMessages.en,
     ...standaloneGameMessages.en,
     "gameShelf.new": "New games",
@@ -193,12 +197,14 @@ export const messages = {
   },
   "tr": {
     ...forgeMessages.tr,
+    ...platformMessages.tr,
+    ...libraryMessages.tr,
     ...gameShelfMessages.tr,
     ...standaloneGameMessages.tr,
     "gameShelf.new": "Yeni oyunlar",
     "home.start": "Bugünün oyununa başla",
     "home.allPlay": "Tüm deneyimleri gör",
-    "home.allCreate": "Language Forge’u keşfetnı gör",
+    "home.allCreate": "Language Forge’u keşfet",
     "common.howItWorks": "Nasıl kullanılır?",
     "forge.projectFiles": "Proje dosyaları",
     "forge.regeneration": "Yeniden oluştur",

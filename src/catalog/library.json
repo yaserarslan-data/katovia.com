@@ -1,0 +1,1158 @@
+[
+  {
+    "id": "koi-pond",
+    "kind": "activity",
+    "route": "/play/koi-pond/",
+    "trRoute": "/tr/play/koi-pond/",
+    "categories": [
+      "relaxing",
+      "simulation"
+    ],
+    "mobile": true,
+    "daily": false,
+    "names": {
+      "en": "Koi Pond",
+      "tr": "Koi Göleti"
+    },
+    "seo": {
+      "en": {
+        "title": "Koi Pond — Calm Interactive Fish Experience | Katovia",
+        "description": "Feed koi fish, create water ripples and unwind beside an interactive pond. A free, peaceful browser experience for mouse, keyboard and touch.",
+        "keywords": [
+          "koi pond game",
+          "virtual fish pond",
+          "relaxing fish game"
+        ]
+      },
+      "tr": {
+        "title": "Koi Göleti – Rahatlatıcı Sanal Balık Oyunu | Katovia Games",
+        "description": "Koi balıklarını besle, su dalgaları oluştur ve huzurlu bir gölette dinlen. Fare, klavye ve dokunmatik ekranla ücretsiz tarayıcı deneyimi.",
+        "keywords": [
+          "sanal balık göleti",
+          "koi balığı oyunu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Relax by the Pond",
+      "tr": "Gölette Rahatla"
+    },
+    "instructions": {
+      "en": "Touch the water to feed the fish and create ripples. Move the focus with the arrow keys and press Space to feed them.",
+      "tr": "Balıkları beslemek ve dalga oluşturmak için suya dokun. Odağı yön tuşlarıyla taşı, yem vermek için Space tuşuna bas."
+    },
+    "featuredRank": 1,
+    "added": "2026-10-04",
+    "cover": "/covers/koi-pond",
+    "titleKey": "catalogGame.koi-pond.title",
+    "descriptionKey": "catalogGame.koi-pond.description",
+    "seoPreserved": true,
+    "module": "koi-pond",
+    "activity": true,
+    "popularRank": 1
+  },
+  {
+    "id": "particle-universe",
+    "kind": "activity",
+    "route": "/play/particle-universe/",
+    "trRoute": "/tr/play/particle-universe/",
+    "categories": [
+      "simulation",
+      "creative",
+      "relaxing"
+    ],
+    "mobile": true,
+    "daily": false,
+    "names": {
+      "en": "Particle Universe",
+      "tr": "Parçacık Evreni"
+    },
+    "seo": {
+      "en": {
+        "title": "Particle Universe — Interactive Canvas Toy | Katovia",
+        "description": "Attract, scatter and orbit glowing particles in an interactive particle simulator. Shape a tiny universe with your mouse, keyboard or touchscreen.",
+        "keywords": [
+          "particle simulator",
+          "particle sandbox",
+          "interactive particles"
+        ]
+      },
+      "tr": {
+        "title": "Parçacık Evreni – İnteraktif Parçacık Simülatörü | Katovia Games",
+        "description": "İnteraktif parçacık simülatöründe ışıklı parçacıkları çek, dağıt ve yörüngeye al. Fare, klavye veya dokunmatik ekranla kendi evrenini oluştur.",
+        "keywords": [
+          "parçacık simülasyonu",
+          "interaktif parçacıklar"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Create Your Universe",
+      "tr": "Evrenini Oluştur"
+    },
+    "instructions": {
+      "en": "Move across the canvas to guide the particles. Switch between attract, repel and orbit, then click or press Space for a burst.",
+      "tr": "Parçacıkları yönlendirmek için oyun alanında hareket et. Çek, it ve yörünge modlarını değiştir; patlama için tıkla veya Space tuşuna bas."
+    },
+    "featuredRank": 11,
+    "added": "2026-10-04",
+    "cover": "/covers/particle-universe",
+    "titleKey": "catalogGame.particle-universe.title",
+    "descriptionKey": "catalogGame.particle-universe.description",
+    "seoPreserved": true,
+    "module": "particle-universe",
+    "activity": true,
+    "popularRank": 3
+  },
+  {
+    "id": "pixel-piano",
+    "kind": "activity",
+    "route": "/play/pixel-piano/",
+    "trRoute": "/tr/play/pixel-piano/",
+    "categories": [
+      "creative",
+      "relaxing"
+    ],
+    "mobile": true,
+    "daily": false,
+    "names": {
+      "en": "Pixel Piano",
+      "tr": "Piksel Piyano"
+    },
+    "seo": {
+      "en": {
+        "title": "Pixel Piano — Interactive Music Toy | Katovia",
+        "description": "Play a colorful virtual piano using your keyboard, mouse or touchscreen. Create pentatonic melodies and pixel ripples in a free browser music game.",
+        "keywords": [
+          "virtual piano",
+          "online piano",
+          "pixel piano",
+          "interactive music game"
+        ]
+      },
+      "tr": {
+        "title": "Piksel Piyano – Ücretsiz Sanal Piyano Çal | Katovia Games",
+        "description": "Klavye, fare veya dokunmatik ekranla renkli bir sanal piyano çal. Ücretsiz müzik oyununda pentatonik melodiler ve piksel dalgaları oluştur.",
+        "keywords": [
+          "sanal piyano",
+          "online piyano",
+          "müzik oyunu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Play the Piano",
+      "tr": "Piyano Çal"
+    },
+    "instructions": {
+      "en": "Tap or drag across the piano. Use A S D F G H J K L and semicolon on a keyboard; sound starts with your first interaction.",
+      "tr": "Piyanoya dokun veya üzerinde sürükle. Klavyede A S D F G H J K L ve noktalı virgül tuşlarını kullan; ses ilk etkileşimde başlar."
+    },
+    "featuredRank": 3,
+    "added": "2026-10-04",
+    "cover": "/covers/pixel-piano",
+    "titleKey": "catalogGame.pixel-piano.title",
+    "descriptionKey": "catalogGame.pixel-piano.description",
+    "seoPreserved": true,
+    "module": "pixel-piano",
+    "activity": true,
+    "popularRank": 2
+  },
+  {
+    "id": "approve-or-deny",
+    "kind": "hosted",
+    "route": "/play/approve-or-deny/",
+    "trRoute": "/tr/play/approve-or-deny/",
+    "categories": [
+      "puzzle",
+      "simulation"
+    ],
+    "mobile": false,
+    "daily": false,
+    "names": {
+      "en": "Approve or Deny",
+      "tr": "Onayla veya Reddet"
+    },
+    "seo": {
+      "en": {
+        "title": "Approve or Deny – Decision Making Simulator | Katovia Games",
+        "description": "Inspect applications, follow changing rules and make approval decisions across 20 shifts. Play a free document-checking simulator in your browser.",
+        "keywords": [
+          "decision making game",
+          "document checking game",
+          "approval simulator"
+        ]
+      },
+      "tr": {
+        "title": "Onayla veya Reddet – Karar Verme Oyunu | Katovia Games",
+        "description": "Başvuruları incele, değişen kuralları takip et ve 20 vardiya boyunca karar ver. Ücretsiz belge kontrol simülasyonunu tarayıcında oyna.",
+        "keywords": [
+          "karar verme oyunu",
+          "belge kontrol oyunu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Start Your Shift",
+      "tr": "Vardiyana Başla"
+    },
+    "instructions": {
+      "en": "Read the application and compare it with the current rules. Use the in-game controls to approve or deny; the game provides its instructions in English.",
+      "tr": "Başvuruyu oku ve güncel kurallarla karşılaştır. Onay veya ret için oyun içi kontrolleri kullan; oyunun talimatları İngilizcedir."
+    },
+    "featuredRank": 53,
+    "added": "2026-11-12",
+    "cover": "/covers/approve-or-deny",
+    "titleKey": "catalogGame.approve-or-deny.title",
+    "descriptionKey": "catalogGame.approve-or-deny.description",
+    "version": "1.1",
+    "runtime": "/game-builds/approve-or-deny/1.1/",
+    "gameLanguage": "en"
+  },
+  {
+    "id": "how-fast-can-you-type",
+    "kind": "hosted",
+    "route": "/play/how-fast-can-you-type/",
+    "trRoute": "/tr/play/how-fast-can-you-type/",
+    "categories": [
+      "skill"
+    ],
+    "mobile": false,
+    "daily": false,
+    "names": {
+      "en": "How Fast Can You Type?",
+      "tr": "Ne Kadar Hızlı Yazabilirsin?"
+    },
+    "seo": {
+      "en": {
+        "title": "Free Typing Speed Test – How Fast Can You Type? | Katovia Games",
+        "description": "Test typing speed and accuracy across 20 English keyboard exercises. Play a free browser typing game and work through each exercise at your desk.",
+        "keywords": [
+          "typing speed test",
+          "typing game",
+          "English typing practice"
+        ]
+      },
+      "tr": {
+        "title": "Yazma Hızı Testi – Ne Kadar Hızlı Yazabilirsin? | Katovia Games",
+        "description": "20 İngilizce klavye alıştırmasında yazma hızını ve doğruluğunu test et. Ücretsiz tarayıcı oyununu fiziksel klavyenle oyna ve bölümlerde ilerle.",
+        "keywords": [
+          "klavye hız testi",
+          "yazma hızı oyunu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Test Your Typing Speed",
+      "tr": "Yazma Hızını Test Et"
+    },
+    "instructions": {
+      "en": "Use a physical keyboard to type the displayed English text. Follow the in-game instructions and complete the exercises accurately.",
+      "tr": "Gösterilen İngilizce metni fiziksel klavyeyle yaz. Oyun içi talimatları takip et ve alıştırmaları doğru biçimde tamamla."
+    },
+    "featuredRank": 10,
+    "added": "2026-11-12",
+    "cover": "/covers/how-fast-can-you-type",
+    "titleKey": "catalogGame.how-fast-can-you-type.title",
+    "descriptionKey": "catalogGame.how-fast-can-you-type.description",
+    "version": "0.2",
+    "runtime": "/game-builds/how-fast-can-you-type/0.2/",
+    "gameLanguage": "en"
+  },
+  {
+    "id": "i-was-born-to-be-great",
+    "kind": "hosted",
+    "route": "/play/i-was-born-to-be-great/",
+    "trRoute": "/tr/play/i-was-born-to-be-great/",
+    "categories": [
+      "story"
+    ],
+    "mobile": false,
+    "daily": false,
+    "names": {
+      "en": "I Was Born to Be Great",
+      "tr": "I Was Born to Be Great"
+    },
+    "seo": {
+      "en": {
+        "title": "I Was Born to Be Great – Cinematic Story Game | Katovia Games",
+        "description": "Follow Ren through six chapters of cinematic action in an independent browser story game. Begin the complete edition with your keyboard.",
+        "keywords": [
+          "cinematic story game",
+          "indie story game",
+          "browser adventure"
+        ]
+      },
+      "tr": {
+        "title": "I Was Born to Be Great – Sinematik Hikâye Oyunu | Katovia Games",
+        "description": "Bağımsız tarayıcı oyununda Ren’in altı bölümlük sinematik aksiyon hikâyesine katıl. Tam sürümdeki yolculuğuna fiziksel klavyenle başla.",
+        "keywords": [
+          "sinematik hikâye oyunu",
+          "tarayıcı macera oyunu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Begin the Journey",
+      "tr": "Yolculuğa Başla"
+    },
+    "instructions": {
+      "en": "Follow the story and the on-screen keyboard prompts. The complete edition includes six chapters, with English dialogue and instructions.",
+      "tr": "Hikâyeyi ve ekrandaki klavye yönergelerini takip et. Tam sürüm altı bölüm içerir; diyalog ve talimatlar İngilizcedir."
+    },
+    "featuredRank": 55,
+    "added": "2026-11-12",
+    "cover": "/covers/i-was-born-to-be-great",
+    "titleKey": "catalogGame.i-was-born-to-be-great.title",
+    "descriptionKey": "catalogGame.i-was-born-to-be-great.description",
+    "version": "1.1",
+    "runtime": "/game-builds/i-was-born-to-be-great/1.1/",
+    "gameLanguage": "en"
+  },
+  {
+    "id": "night-shift-0300",
+    "kind": "hosted",
+    "route": "/play/night-shift-0300/",
+    "trRoute": "/tr/play/night-shift-0300/",
+    "categories": [
+      "story",
+      "puzzle"
+    ],
+    "mobile": false,
+    "daily": false,
+    "names": {
+      "en": "Night Shift: 03:00",
+      "tr": "Gece Vardiyası 03:00"
+    },
+    "seo": {
+      "en": {
+        "title": "Night Shift 03:00 – CCTV Horror & Anomaly Game | Katovia Games",
+        "description": "Monitor CCTV cameras, spot unusual changes and report anomalies across seven eerie nights. Play a free observation horror game in your browser.",
+        "keywords": [
+          "CCTV horror game",
+          "anomaly detection game",
+          "observation horror"
+        ]
+      },
+      "tr": {
+        "title": "Gece Vardiyası 03:00 – Kamera ve Anomali Oyunu | Katovia Games",
+        "description": "Güvenlik kameralarını izle, olağan dışı değişimleri bul ve yedi ürpertici gece boyunca anomalileri bildir. Ücretsiz gözlem ve gerilim oyunu.",
+        "keywords": [
+          "anomali bulma oyunu",
+          "kamera gerilim oyunu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Begin the Night Shift",
+      "tr": "Gece Vardiyasına Başla"
+    },
+    "instructions": {
+      "en": "Study each camera view and report changes using the game’s controls. Read the English instructions before beginning the seven-night shift.",
+      "tr": "Kamera görüntülerini incele ve değişimleri oyun kontrolleriyle bildir. Yedi gecelik vardiyaya başlamadan önce İngilizce talimatları oku."
+    },
+    "featuredRank": 7,
+    "added": "2026-11-12",
+    "cover": "/covers/night-shift-0300",
+    "titleKey": "catalogGame.night-shift-0300.title",
+    "descriptionKey": "catalogGame.night-shift-0300.description",
+    "version": "1.1",
+    "runtime": "/game-builds/night-shift-0300/1.1/",
+    "gameLanguage": "en"
+  },
+  {
+    "id": "sorting-error",
+    "kind": "hosted",
+    "route": "/play/sorting-error/",
+    "trRoute": "/tr/play/sorting-error/",
+    "categories": [
+      "skill",
+      "puzzle"
+    ],
+    "mobile": false,
+    "daily": false,
+    "names": {
+      "en": "Sorting Error",
+      "tr": "Sorting Error"
+    },
+    "seo": {
+      "en": {
+        "title": "Sorting Error – Parcel Sorting & Arcade Game | Katovia Games",
+        "description": "Sort parcels according to the rules and test your attention across three shifts. Try a free arcade sorting prototype directly in your browser.",
+        "keywords": [
+          "parcel sorting game",
+          "warehouse game",
+          "arcade sorting game"
+        ]
+      },
+      "tr": {
+        "title": "Sorting Error – Kargo Ayırma ve Beceri Oyunu | Katovia Games",
+        "description": "Paketleri kurallara göre ayır ve üç vardiya boyunca dikkatini test et. Ücretsiz arcade kargo ayırma prototipini doğrudan tarayıcında oyna.",
+        "keywords": [
+          "kargo ayırma oyunu",
+          "depo oyunu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Start Sorting",
+      "tr": "Ayırmaya Başla"
+    },
+    "instructions": {
+      "en": "Read the sorting rules and direct each parcel to its correct destination. Follow the English in-game controls across three shifts.",
+      "tr": "Ayırma kurallarını oku ve her paketi doğru yere yönlendir. Üç vardiya boyunca İngilizce oyun içi kontrolleri takip et."
+    },
+    "featuredRank": 57,
+    "added": "2026-11-12",
+    "cover": "/covers/sorting-error",
+    "titleKey": "catalogGame.sorting-error.title",
+    "descriptionKey": "catalogGame.sorting-error.description",
+    "version": "0.1",
+    "runtime": "/game-builds/sorting-error/0.1/",
+    "gameLanguage": "en"
+  },
+  {
+    "id": "the-liquor-ledger",
+    "kind": "hosted",
+    "route": "/play/the-liquor-ledger/",
+    "trRoute": "/tr/play/the-liquor-ledger/",
+    "categories": [
+      "simulation"
+    ],
+    "mobile": false,
+    "daily": false,
+    "names": {
+      "en": "The Liquor Ledger",
+      "tr": "The Liquor Ledger"
+    },
+    "seo": {
+      "en": {
+        "title": "The Liquor Ledger – Bartender & Shop Simulator | Katovia Games",
+        "description": "Mix virtual drinks and manage a shop at your own pace. Explore a free bartender and shop simulation prototype, with no download required.",
+        "keywords": [
+          "bartender simulator",
+          "shop simulator",
+          "drink mixing game"
+        ]
+      },
+      "tr": {
+        "title": "The Liquor Ledger – Barmen ve Dükkân Simülasyonu | Katovia Games",
+        "description": "Sanal içecekler hazırla ve dükkânını kendi hızında yönet. İndirme gerektirmeyen ücretsiz barmen ve dükkân simülasyonu prototipini keşfet.",
+        "keywords": [
+          "barmen simülasyonu",
+          "dükkân yönetme oyunu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Open Your Shop",
+      "tr": "Dükkânını Aç"
+    },
+    "instructions": {
+      "en": "Follow the in-game recipes and shop controls to mix virtual drinks. The prototype uses English and can be explored at your own pace.",
+      "tr": "Sanal içecekler hazırlamak için oyun içi tarifleri ve dükkân kontrollerini takip et. İngilizce prototipi kendi hızında keşfedebilirsin."
+    },
+    "featuredRank": 58,
+    "added": "2026-11-12",
+    "cover": "/covers/the-liquor-ledger",
+    "titleKey": "catalogGame.the-liquor-ledger.title",
+    "descriptionKey": "catalogGame.the-liquor-ledger.description",
+    "version": "0.4",
+    "runtime": "/game-builds/the-liquor-ledger/0.4/",
+    "gameLanguage": "en"
+  },
+  {
+    "id": "zen-garden",
+    "kind": "standalone",
+    "route": "/play/zen-garden/",
+    "trRoute": "/tr/play/zen-garden/",
+    "categories": [
+      "relaxing",
+      "creative"
+    ],
+    "mobile": true,
+    "daily": false,
+    "names": {
+      "en": "Zen Garden",
+      "tr": "Zen Bahçesi"
+    },
+    "seo": {
+      "en": {
+        "title": "Zen Garden – Free Relaxing Japanese Garden Game | Katovia Games",
+        "description": "Rake textured sand, arrange stones and create peaceful patterns in a Japanese-inspired virtual Zen garden. Play free and save your garden as a PNG.",
+        "keywords": [
+          "zen garden game",
+          "virtual zen garden",
+          "relaxing sandbox"
+        ]
+      },
+      "tr": {
+        "title": "Zen Bahçesi – Rahatlatıcı Japon Bahçesi Oyunu | Katovia Games",
+        "description": "Japon bahçelerinden ilham alan sanal Zen bahçesinde kuma desen çiz ve taşları yerleştir. Ücretsiz oyna, bahçeni PNG görseli olarak kaydet.",
+        "keywords": [
+          "sanal Zen bahçesi",
+          "rahatlatıcı bahçe oyunu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Create Your Zen Garden",
+      "tr": "Zen Bahçeni Oluştur"
+    },
+    "instructions": {
+      "en": "Choose a rake and drag across the sand. Place stones, adjust brush size, undo actions or save a PNG; use arrows and Shift for keyboard drawing.",
+      "tr": "Bir tırmık seçip kumda sürükle. Taş yerleştir, boyutu değiştir, işlemi geri al veya PNG kaydet; klavyede yön tuşları ve Shift ile çiz."
+    },
+    "featuredRank": 6,
+    "added": "2026-12-01",
+    "cover": "/covers/zen-garden",
+    "titleKey": "catalogGame.zen-garden.title",
+    "descriptionKey": "catalogGame.zen-garden.description",
+    "source": "src/standalone-games/zen-garden",
+    "gameLanguage": "localized"
+  },
+  {
+    "id": "liquid-colors",
+    "kind": "standalone",
+    "route": "/play/liquid-colors/",
+    "trRoute": "/tr/play/liquid-colors/",
+    "categories": [
+      "creative",
+      "simulation",
+      "relaxing"
+    ],
+    "mobile": true,
+    "daily": false,
+    "names": {
+      "en": "Liquid Colors",
+      "tr": "Akışkan Renkler"
+    },
+    "seo": {
+      "en": {
+        "title": "Liquid Colors – Interactive Fluid Art Simulator | Katovia Games",
+        "description": "Blend flowing colors, paint swirling patterns and create digital fluid art. Adjust palettes, brushes and motion in a free interactive browser simulator.",
+        "keywords": [
+          "fluid simulation",
+          "liquid art simulator",
+          "color mixing game"
+        ]
+      },
+      "tr": {
+        "title": "Akışkan Renkler – İnteraktif Renk Simülasyonu | Katovia Games",
+        "description": "Akışkan renkleri karıştır, girdaplar çiz ve dijital sanat oluştur. Ücretsiz interaktif simülatörde paleti, fırçayı ve renk akışını ayarla.",
+        "keywords": [
+          "akışkan renk simülasyonu",
+          "renk karıştırma oyunu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Play with Colors",
+      "tr": "Renklerle Oyna"
+    },
+    "instructions": {
+      "en": "Drag on the canvas to add color and motion. Adjust palette, brush size and flow; turn auto flow on or off and save your artwork as a PNG.",
+      "tr": "Renk ve hareket eklemek için oyun alanında sürükle. Paleti, fırçayı ve akışı ayarla; otomatik akışı aç veya kapat ve eserini PNG kaydet."
+    },
+    "featuredRank": 4,
+    "added": "2026-12-01",
+    "cover": "/covers/liquid-colors",
+    "titleKey": "catalogGame.liquid-colors.title",
+    "descriptionKey": "catalogGame.liquid-colors.description",
+    "source": "src/standalone-games/liquid-colors",
+    "gameLanguage": "localized"
+  },
+  {
+    "id": "rainy-window",
+    "kind": "standalone",
+    "route": "/play/rainy-window/",
+    "trRoute": "/tr/play/rainy-window/",
+    "categories": [
+      "relaxing",
+      "simulation"
+    ],
+    "mobile": true,
+    "daily": false,
+    "names": {
+      "en": "Rainy Window",
+      "tr": "Yağmurlu Pencere"
+    },
+    "seo": {
+      "en": {
+        "title": "Rainy Window – Relaxing Rain Simulator Online | Katovia Games",
+        "description": "Watch droplets slide down a rainy window and draw on misted glass. Choose a city, forest or cabin scene and take a peaceful browser break.",
+        "keywords": [
+          "rain simulator",
+          "rainy window game",
+          "virtual rain"
+        ]
+      },
+      "tr": {
+        "title": "Yağmurlu Pencere – Rahatlatıcı Yağmur Simülasyonu | Katovia Games",
+        "description": "Yağmurlu camdan süzülen damlaları izle ve buğulu cama çizim yap. Şehir, orman veya kulübe manzarasını seçip huzurlu bir tarayıcı molası ver.",
+        "keywords": [
+          "yağmur simülasyonu",
+          "yağmurlu pencere oyunu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Enjoy the Rain",
+      "tr": "Yağmurun Keyfini Çıkar"
+    },
+    "instructions": {
+      "en": "Drag across the window to wipe the mist. Choose a scene, change rain and condensation, and enable optional rain sound when you want it.",
+      "tr": "Buğuyu silmek için camda sürükle. Manzarayı seç, yağmuru ve buğuyu değiştir; istersen yağmur sesini aç."
+    },
+    "featuredRank": 61,
+    "added": "2026-12-01",
+    "cover": "/covers/rainy-window",
+    "titleKey": "catalogGame.rainy-window.title",
+    "descriptionKey": "catalogGame.rainy-window.description",
+    "source": "src/standalone-games/rainy-window",
+    "gameLanguage": "localized"
+  },
+  {
+    "id": "sand-box",
+    "kind": "standalone",
+    "route": "/play/sand-box/",
+    "trRoute": "/tr/play/sand-box/",
+    "categories": [
+      "simulation",
+      "creative"
+    ],
+    "mobile": true,
+    "daily": false,
+    "names": {
+      "en": "Sand Box",
+      "tr": "Kum Kutusu"
+    },
+    "seo": {
+      "en": {
+        "title": "Sand Box – Free Falling Sand & Physics Simulator | Katovia Games",
+        "description": "Experiment with falling sand, water, fire, oil and plants in a pixel physics sandbox. Draw materials, watch reactions and save your creation.",
+        "keywords": [
+          "falling sand game",
+          "sand simulator",
+          "physics sandbox",
+          "element simulator"
+        ]
+      },
+      "tr": {
+        "title": "Kum Kutusu – Ücretsiz Kum ve Fizik Simülasyonu | Katovia Games",
+        "description": "Piksel fiziği oyununda kum, su, ateş, yağ ve bitkilerle deneyler yap. Malzemeleri çiz, etkileşimleri izle ve kendi oyun alanını kaydet.",
+        "keywords": [
+          "kum simülasyonu",
+          "fizik oyun alanı",
+          "element oyunu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Experiment Now",
+      "tr": "Denemeye Başla"
+    },
+    "instructions": {
+      "en": "Choose a material and draw on the canvas. Adjust brush size or simulation speed, pause to build, and use the demo to explore material interactions.",
+      "tr": "Bir malzeme seçip oyun alanına çiz. Fırça boyutunu veya simülasyon hızını ayarla, inşa etmek için duraklat ve demoyla etkileşimleri keşfet."
+    },
+    "featuredRank": 2,
+    "added": "2026-12-01",
+    "cover": "/covers/sand-box",
+    "titleKey": "catalogGame.sand-box.title",
+    "descriptionKey": "catalogGame.sand-box.description",
+    "source": "src/standalone-games/sand-box",
+    "gameLanguage": "localized"
+  },
+  {
+    "id": "star-maker",
+    "kind": "standalone",
+    "route": "/play/star-maker/",
+    "trRoute": "/tr/play/star-maker/",
+    "categories": [
+      "creative",
+      "relaxing"
+    ],
+    "mobile": true,
+    "daily": false,
+    "names": {
+      "en": "Star Maker",
+      "tr": "Yıldız Oluşturucu"
+    },
+    "seo": {
+      "en": {
+        "title": "Star Maker – Create Your Own Constellations Online | Katovia Games",
+        "description": "Place glowing stars, connect your own constellations and name your night sky. Enjoy a free creative browser game and save your design as a PNG.",
+        "keywords": [
+          "constellation maker",
+          "star creator",
+          "constellation game"
+        ]
+      },
+      "tr": {
+        "title": "Yıldız Oluşturucu – Kendi Takımyıldızını Tasarla | Katovia Games",
+        "description": "Parlayan yıldızlar yerleştir, kendi takımyıldızlarını birleştir ve gökyüzüne ad ver. Ücretsiz yaratıcı tarayıcı oyununda tasarımını PNG kaydet.",
+        "keywords": [
+          "takımyıldızı oluşturma",
+          "yıldız tasarlama oyunu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Create Your Stars",
+      "tr": "Yıldızlarını Oluştur"
+    },
+    "instructions": {
+      "en": "Place stars with a click or tap, then select Connect to join them. Change star color and size, name your constellation and save your sky.",
+      "tr": "Tıklayarak veya dokunarak yıldız yerleştir, birleştirmek için Bağla aracını seç. Renk ve boyutu değiştir, takımyıldızına ad ver ve kaydet."
+    },
+    "featuredRank": 12,
+    "added": "2026-12-01",
+    "cover": "/covers/star-maker",
+    "titleKey": "catalogGame.star-maker.title",
+    "descriptionKey": "catalogGame.star-maker.description",
+    "source": "src/standalone-games/star-maker",
+    "gameLanguage": "localized"
+  },
+  {
+    "id": "bubble-pop",
+    "kind": "standalone",
+    "route": "/play/bubble-pop/",
+    "trRoute": "/tr/play/bubble-pop/",
+    "categories": [
+      "relaxing",
+      "skill"
+    ],
+    "mobile": true,
+    "daily": false,
+    "names": {
+      "en": "Bubble Pop",
+      "tr": "Baloncuk Patlat"
+    },
+    "seo": {
+      "en": {
+        "title": "Bubble Pop – Free Relaxing Bubble Popping Game | Katovia Games",
+        "description": "Pop colorful floating bubbles for a satisfying break, or try a 30-second challenge. Play a free bubble popping game with mouse, keyboard or touch.",
+        "keywords": [
+          "bubble pop game",
+          "bubble popping game",
+          "satisfying game"
+        ]
+      },
+      "tr": {
+        "title": "Baloncuk Patlat – Ücretsiz Rahatlatıcı Balon Oyunu | Katovia Games",
+        "description": "Keyifli bir mola için renkli baloncukları patlat veya 30 saniyelik yarışı dene. Fare, klavye ve dokunmatik ekranla ücretsiz baloncuk oyunu oyna.",
+        "keywords": [
+          "baloncuk patlatma oyunu",
+          "rahatlatıcı balon oyunu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Pop Some Bubbles",
+      "tr": "Baloncukları Patlat"
+    },
+    "instructions": {
+      "en": "Tap floating bubbles to pop them. Choose Relax for endless play or a 30-second challenge; use arrows to select bubbles and Enter to pop.",
+      "tr": "Süzülen baloncuklara dokunarak patlat. Sonsuz oyun için Rahatla veya 30 saniyelik yarışı seç; klavyede yön tuşlarıyla seç, Enter ile patlat."
+    },
+    "featuredRank": 5,
+    "added": "2026-12-01",
+    "cover": "/covers/bubble-pop",
+    "titleKey": "catalogGame.bubble-pop.title",
+    "descriptionKey": "catalogGame.bubble-pop.description",
+    "source": "src/standalone-games/bubble-pop",
+    "gameLanguage": "localized"
+  },
+  {
+    "id": "virtual-aquarium",
+    "kind": "standalone",
+    "route": "/play/virtual-aquarium/",
+    "trRoute": "/tr/play/virtual-aquarium/",
+    "categories": [
+      "relaxing",
+      "simulation"
+    ],
+    "mobile": true,
+    "daily": false,
+    "names": {
+      "en": "Virtual Aquarium",
+      "tr": "Sanal Akvaryum"
+    },
+    "seo": {
+      "en": {
+        "title": "Virtual Aquarium – Free Interactive Fish Tank Online",
+        "description": "Feed colorful fish, add new swimmers and switch aquarium lighting. Explore a peaceful interactive fish tank in a free browser simulation.",
+        "keywords": [
+          "virtual aquarium",
+          "online fish tank",
+          "aquarium simulator"
+        ]
+      },
+      "tr": {
+        "title": "Sanal Akvaryum – Ücretsiz İnteraktif Akvaryum | Katovia Games",
+        "description": "Renkli balıkları besle, yeni balıklar ekle ve akvaryum ışığını değiştir. Ücretsiz tarayıcı simülasyonunda huzurlu bir su altı dünyasını keşfet.",
+        "keywords": [
+          "sanal akvaryum",
+          "akvaryum simülasyonu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Explore the Aquarium",
+      "tr": "Akvaryumu Keşfet"
+    },
+    "instructions": {
+      "en": "Tap inside the aquarium to feed the fish. Use the controls to add or remove fish, change lighting, pause the scene or save a PNG.",
+      "tr": "Balıkları beslemek için akvaryuma dokun. Kontrollerle balık ekle veya çıkar, ışığı değiştir, sahneyi duraklat veya PNG kaydet."
+    },
+    "featuredRank": 8,
+    "added": "2026-12-01",
+    "cover": "/covers/virtual-aquarium",
+    "titleKey": "catalogGame.virtual-aquarium.title",
+    "descriptionKey": "catalogGame.virtual-aquarium.description",
+    "source": "src/standalone-games/virtual-aquarium",
+    "gameLanguage": "localized"
+  },
+  {
+    "id": "virtual-lava-lamp",
+    "kind": "standalone",
+    "route": "/play/virtual-lava-lamp/",
+    "trRoute": "/tr/play/virtual-lava-lamp/",
+    "categories": [
+      "relaxing",
+      "simulation"
+    ],
+    "mobile": true,
+    "daily": false,
+    "names": {
+      "en": "Virtual Lava Lamp",
+      "tr": "Sanal Lav Lambası"
+    },
+    "seo": {
+      "en": {
+        "title": "Virtual Lava Lamp – Relaxing Lava Lamp Simulator | Katovia Games",
+        "description": "Watch colorful wax blobs rise, merge and flow in a virtual lava lamp. Adjust heat and palettes or add blobs in a free relaxing browser simulator.",
+        "keywords": [
+          "virtual lava lamp",
+          "lava lamp simulator",
+          "relaxing visuals"
+        ]
+      },
+      "tr": {
+        "title": "Sanal Lav Lambası – Rahatlatıcı Lav Simülasyonu | Katovia Games",
+        "description": "Sanal lav lambasında renkli lav kütlelerinin yükselip birleşmesini izle. Ücretsiz simülatörde sıcaklığı ve paleti ayarla veya yeni lav ekle.",
+        "keywords": [
+          "sanal lav lambası",
+          "lav lambası simülasyonu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Turn On the Lava Lamp",
+      "tr": "Lav Lambasını Aç"
+    },
+    "instructions": {
+      "en": "Adjust heat and color palette to change the lamp. Add wax blobs, pause the motion, enable optional sound or save your scene as a PNG.",
+      "tr": "Lambayı değiştirmek için sıcaklığı ve paleti ayarla. Lav ekle, hareketi duraklat, isteğe bağlı sesi aç veya sahneni PNG kaydet."
+    },
+    "featuredRank": 66,
+    "added": "2026-12-01",
+    "cover": "/covers/virtual-lava-lamp",
+    "titleKey": "catalogGame.virtual-lava-lamp.title",
+    "descriptionKey": "catalogGame.virtual-lava-lamp.description",
+    "source": "src/standalone-games/virtual-lava-lamp",
+    "gameLanguage": "localized"
+  },
+  {
+    "id": "snow-globe",
+    "kind": "standalone",
+    "route": "/play/snow-globe/",
+    "trRoute": "/tr/play/snow-globe/",
+    "categories": [
+      "relaxing",
+      "simulation"
+    ],
+    "mobile": true,
+    "daily": false,
+    "names": {
+      "en": "Snow Globe",
+      "tr": "Kar Küresi"
+    },
+    "seo": {
+      "en": {
+        "title": "Snow Globe – Interactive Virtual Snow Globe Online | Katovia Games",
+        "description": "Shake a miniature winter world and watch the snow swirl and settle. Explore a free virtual snow globe with scenes, lighting and optional sound.",
+        "keywords": [
+          "virtual snow globe",
+          "snow globe simulator",
+          "winter relaxation game"
+        ]
+      },
+      "tr": {
+        "title": "Kar Küresi – İnteraktif Sanal Kar Küresi | Katovia Games",
+        "description": "Minyatür kış dünyasını salla, karın uçuşup yerleşmesini izle. Manzara, ışık ve isteğe bağlı sesle ücretsiz sanal kar küresini keşfet.",
+        "keywords": [
+          "sanal kar küresi",
+          "kar küresi simülasyonu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Explore the Snow Globe",
+      "tr": "Kar Küresini Keşfet"
+    },
+    "instructions": {
+      "en": "Shake the globe using the control or interact with the scene. Change the setting and lighting, pause the snow or save a picture.",
+      "tr": "Kontrolle küreyi salla veya sahneyle etkileşime gir. Manzarayı ve ışığı değiştir, karı duraklat veya bir görsel kaydet."
+    },
+    "featuredRank": 67,
+    "added": "2026-12-01",
+    "cover": "/covers/snow-globe",
+    "titleKey": "catalogGame.snow-globe.title",
+    "descriptionKey": "catalogGame.snow-globe.description",
+    "source": "src/standalone-games/snow-globe",
+    "gameLanguage": "localized"
+  },
+  {
+    "id": "firefly-garden",
+    "kind": "standalone",
+    "route": "/play/firefly-garden/",
+    "trRoute": "/tr/play/firefly-garden/",
+    "categories": [
+      "relaxing",
+      "creative"
+    ],
+    "mobile": true,
+    "daily": false,
+    "names": {
+      "en": "Firefly Garden",
+      "tr": "Ateş Böceği Bahçesi"
+    },
+    "seo": {
+      "en": {
+        "title": "Firefly Garden – Relaxing Magical Night Garden | Katovia Games",
+        "description": "Guide glowing fireflies through a peaceful night garden. Adjust the scene, attract the lights and enjoy a free relaxing nature experience online.",
+        "keywords": [
+          "firefly game",
+          "virtual firefly garden",
+          "relaxing nature game"
+        ]
+      },
+      "tr": {
+        "title": "Ateş Böceği Bahçesi – Rahatlatıcı Gece Bahçesi | Katovia Games",
+        "description": "Parlayan ateş böceklerini huzurlu gece bahçesinde yönlendir. Sahneyi ayarla, ışıkları kendine çek ve ücretsiz doğa deneyiminin keyfini çıkar.",
+        "keywords": [
+          "ateş böceği oyunu",
+          "sanal gece bahçesi"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Enter the Garden",
+      "tr": "Bahçeye Gir"
+    },
+    "instructions": {
+      "en": "Move across the garden to attract fireflies and explore the controls. Adjust their number or speed, pause, enable sound or save the garden.",
+      "tr": "Ateş böceklerini çekmek için bahçede hareket et ve kontrolleri keşfet. Sayıyı veya hızı ayarla, duraklat, sesi aç veya bahçeyi kaydet."
+    },
+    "featuredRank": 68,
+    "added": "2026-12-01",
+    "cover": "/covers/firefly-garden",
+    "titleKey": "catalogGame.firefly-garden.title",
+    "descriptionKey": "catalogGame.firefly-garden.description",
+    "source": "src/standalone-games/firefly-garden",
+    "gameLanguage": "localized"
+  },
+  {
+    "id": "stop-at-five",
+    "kind": "daily",
+    "route": "/play/stop-at-five/",
+    "trRoute": "/tr/play/stop-at-five/",
+    "categories": [
+      "skill"
+    ],
+    "mobile": true,
+    "daily": true,
+    "names": {
+      "en": "Stop at 5.00",
+      "tr": "5.00’da Dur"
+    },
+    "seo": {
+      "en": {
+        "title": "Stop at 5 Seconds – Timing Challenge Game | Katovia Games",
+        "description": "Can you stop a hidden timer at exactly five seconds? Try a free daily timing challenge, see your precision and share your first result each day.",
+        "keywords": [
+          "five second challenge",
+          "timing game",
+          "stop at 5 seconds"
+        ]
+      },
+      "tr": {
+        "title": "5 Saniyede Dur – Zamanlama Oyunu | Katovia Games",
+        "description": "Gizli sayacı tam beş saniyede durdurabilir misin? Ücretsiz günlük zamanlama oyununu dene, hassasiyetini gör ve günün ilk sonucunu paylaş.",
+        "keywords": [
+          "beş saniye oyunu",
+          "zamanlama testi"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Test Your Timing",
+      "tr": "Zamanlamanı Dene"
+    },
+    "instructions": {
+      "en": "Press Start, feel five seconds pass, then press Stop. Your first valid attempt is saved for the UTC day; returning tomorrow gives you a fresh try.",
+      "tr": "Başla’ya bas, beş saniyeyi hisset ve Dur’a bas. İlk geçerli denemen UTC günü için kaydedilir; ertesi gün yeni bir deneme yapabilirsin."
+    },
+    "featuredRank": 69,
+    "added": "2026-10-04",
+    "cover": "/covers/stop-at-five",
+    "titleKey": "catalogGame.stop-at-five.title",
+    "descriptionKey": "catalogGame.stop-at-five.description",
+    "legacyRoute": "/today/"
+  },
+  {
+    "id": "memory-grid",
+    "kind": "daily",
+    "route": "/play/memory-grid/",
+    "trRoute": "/tr/play/memory-grid/",
+    "categories": [
+      "puzzle"
+    ],
+    "mobile": true,
+    "daily": true,
+    "names": {
+      "en": "Memory Grid",
+      "tr": "Hafıza Izgarası"
+    },
+    "seo": {
+      "en": {
+        "title": "Memory Grid – Free Visual Memory Test | Katovia Games",
+        "description": "Remember a pattern of glowing cells and recreate it after it disappears. Play a free visual memory challenge with one saved result per UTC day.",
+        "keywords": [
+          "visual memory test",
+          "memory grid game",
+          "daily memory challenge"
+        ]
+      },
+      "tr": {
+        "title": "Hafıza Izgarası – Görsel Hafıza Testi | Katovia Games",
+        "description": "Parlayan hücre desenini aklında tut ve kaybolunca yeniden oluştur. UTC gününde bir kaydedilen sonuçla ücretsiz görsel hafıza oyununu oyna.",
+        "keywords": [
+          "görsel hafıza testi",
+          "hafıza oyunu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Test Your Memory",
+      "tr": "Hafızanı Dene"
+    },
+    "instructions": {
+      "en": "Watch the highlighted cells, select them after the reveal ends and submit your pattern. Your first valid daily result is kept in this browser.",
+      "tr": "Vurgulanan hücreleri izle, gösterim bitince onları seç ve desenini gönder. İlk geçerli günlük sonucun bu tarayıcıda saklanır."
+    },
+    "featuredRank": 70,
+    "added": "2026-10-04",
+    "cover": "/covers/memory-grid",
+    "titleKey": "catalogGame.memory-grid.title",
+    "descriptionKey": "catalogGame.memory-grid.description",
+    "legacyRoute": "/today/#memory-grid"
+  },
+  {
+    "id": "reaction",
+    "kind": "daily",
+    "route": "/play/reaction/",
+    "trRoute": "/tr/play/reaction/",
+    "categories": [
+      "skill"
+    ],
+    "mobile": true,
+    "daily": true,
+    "names": {
+      "en": "Reaction",
+      "tr": "Tepki"
+    },
+    "seo": {
+      "en": {
+        "title": "Reaction Time Test – Test Your Reflexes | Katovia Games",
+        "description": "Wait for the signal and tap as quickly as you can. Measure reaction time in milliseconds with a free daily browser reflex challenge.",
+        "keywords": [
+          "reaction time test",
+          "reflex test",
+          "reaction game"
+        ]
+      },
+      "tr": {
+        "title": "Reaksiyon Süresi Testi – Refleksini Ölç | Katovia Games",
+        "description": "İşareti bekle ve olabildiğince hızlı dokun. Ücretsiz günlük tarayıcı oyununda reaksiyon süreni milisaniye cinsinden ölç ve refleksini dene.",
+        "keywords": [
+          "reaksiyon süresi testi",
+          "refleks testi"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Test Your Reflexes",
+      "tr": "Refleksini Ölç"
+    },
+    "instructions": {
+      "en": "Start the round and wait until the signal appears before tapping. Early taps can be retried; your first valid daily reaction is saved.",
+      "tr": "Turu başlat ve dokunmadan önce işaretin gelmesini bekle. Erken dokunursan yeniden dene; ilk geçerli günlük tepkin kaydedilir."
+    },
+    "featuredRank": 9,
+    "added": "2026-10-04",
+    "cover": "/covers/reaction",
+    "titleKey": "catalogGame.reaction.title",
+    "descriptionKey": "catalogGame.reaction.description",
+    "legacyRoute": "/today/#reaction"
+  },
+  {
+    "id": "reaction-challenge",
+    "kind": "duel",
+    "route": "/challenge/",
+    "trRoute": "/tr/challenge/",
+    "categories": [
+      "skill"
+    ],
+    "mobile": true,
+    "daily": true,
+    "names": {
+      "en": "Reaction Challenge",
+      "tr": "Refleks Yarışması"
+    },
+    "seo": {
+      "en": {
+        "title": "Reaction Challenge – Challenge Your Friends | Katovia Games",
+        "description": "Set a reaction-time target and send a challenge link to a friend. Play a free casual reflex duel with device-measured scores and rematches.",
+        "keywords": [
+          "reaction challenge",
+          "reflex duel",
+          "challenge friends online"
+        ]
+      },
+      "tr": {
+        "title": "Refleks Yarışması – Arkadaşına Meydan Oku | Katovia Games",
+        "description": "Bir tepki süresi hedefi belirle ve arkadaşına meydan okuma bağlantısı gönder. Cihazda ölçülen skorlar ve rövanşla ücretsiz refleks yarışı oyna.",
+        "keywords": [
+          "refleks yarışması",
+          "arkadaşla tepki oyunu"
+        ]
+      }
+    },
+    "cta": {
+      "en": "Challenge a Friend",
+      "tr": "Arkadaşına Meydan Oku"
+    },
+    "instructions": {
+      "en": "Wait for the signal, tap quickly and share the generated link. Your friend tries to beat your time; targets and scores are casual device measurements.",
+      "tr": "İşareti bekle, hızlı dokun ve oluşan bağlantıyı paylaş. Arkadaşın süreni geçmeye çalışır; hedef ve skorlar cihazda ölçülen eğlencelik sonuçlardır."
+    },
+    "featuredRank": 72,
+    "added": "2026-10-04",
+    "cover": "/covers/reaction-challenge",
+    "titleKey": "catalogGame.reaction-challenge.title",
+    "descriptionKey": "catalogGame.reaction-challenge.description"
+  }
+]

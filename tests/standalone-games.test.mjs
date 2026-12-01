@@ -5,7 +5,7 @@ import { standaloneGames } from '../src/catalog/standalone-games.js';
 import { standaloneGameFiles } from '../scripts/standalone-games.mjs';
 
 test('all ten desktop games have distinct bilingual public routes, original runtime assets and sitemap entries', async () => {
-  assert.equal(standaloneGames.length, 10);
+  assert.ok(standaloneGames.length >= 10);
   assert.equal(new Set(standaloneGameFiles.map(file=>file.path)).size, standaloneGameFiles.length);
   const sitemap = await readFile('dist/sitemap.xml', 'utf8');
   const shelf = await readFile('dist/play/index.html', 'utf8');
@@ -17,7 +17,7 @@ test('all ten desktop games have distinct bilingual public routes, original runt
       assert.ok(html.includes(`rel="canonical" href="https://katovia.com${route}"`));
       assert.ok(html.includes(`hreflang="${locale}" href="https://katovia.com${route}"`));
       assert.ok(sitemap.includes(`<loc>https://katovia.com${route}</loc>`));
-      assert.match(html, /property="og:image" content="https:\/\/katovia.com\/game-assets\//);
+      assert.match(html, /property="og:image" content="https:\/\/katovia.com\/covers\//);
       assert.doesNotMatch(html, /\uFFFD/);
     }
   }

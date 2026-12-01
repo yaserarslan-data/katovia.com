@@ -1,6 +1,6 @@
 import {test,expect} from '@playwright/test';
 test('Particle canvas lazy loads, responds, pauses, and works at responsive widths/DPR',async({page},info)=>{
- const chunks=[];page.on('request',(req)=>{if(req.url().includes('particle-universe'))chunks.push(req.url());});
+ const chunks=[];page.on('request',(req)=>{if(req.url().includes('particle-universe')&&req.url().endsWith('.js'))chunks.push(req.url());});
  await page.goto('/');expect(chunks).toHaveLength(0);
  await page.goto('/play/particle-universe/');const host=page.locator('[data-experience]');await expect(host).toHaveAttribute('data-ready','true');
  await expect(host).toHaveAttribute('data-quality',/\d+/);const canvas=host.locator('canvas');await canvas.click();await canvas.focus();await page.keyboard.press('Space');

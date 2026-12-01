@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-# Personal player pages use HTML noindex and are excluded from the sitemap.
 Sitemap: https://katovia.com/sitemap.xml

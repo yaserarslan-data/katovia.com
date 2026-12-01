@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22.12.0" },
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "scripts": {
     "dev": "node scripts/generate-pages.mjs && vite --host 127.0.0.1",
     "build": "node scripts/generate-pages.mjs && vite build && node scripts/copy-static.mjs && node scripts/check-artifact.mjs && node scripts/asset-sizes.mjs",
@@ -12,7 +14,9 @@
     "test": "npm run check && playwright test",
     "test:browser": "playwright test",
     "test:dev": "node scripts/check-dev.mjs",
-    "qa": "npm run build && npm test && npm run test:dev"
+    "qa": "npm run build && npm test && npm run test:dev",
+    "catalog:check": "node -e \"import('./src/catalog/library.js').then(m => { m.validateCatalog(); console.log(m.games.length + ' catalog entries valid'); })\"",
+    "covers:render": "node scripts/render-cover-art.mjs && python scripts/optimize-cover-art.py"
   },
   "devDependencies": {
     "@playwright/test": "1.63.0",
