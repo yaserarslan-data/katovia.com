@@ -1,38 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://katovia.com/play/bubble-pop/</loc></url>
-  <url><loc>https://katovia.com/tr/play/bubble-pop/</loc></url>
-  <url><loc>https://katovia.com/play/firefly-garden/</loc></url>
-  <url><loc>https://katovia.com/tr/play/firefly-garden/</loc></url>
-  <url><loc>https://katovia.com/play/liquid-colors/</loc></url>
-  <url><loc>https://katovia.com/tr/play/liquid-colors/</loc></url>
-  <url><loc>https://katovia.com/play/rainy-window/</loc></url>
-  <url><loc>https://katovia.com/tr/play/rainy-window/</loc></url>
-  <url><loc>https://katovia.com/play/sand-box/</loc></url>
-  <url><loc>https://katovia.com/tr/play/sand-box/</loc></url>
-  <url><loc>https://katovia.com/play/snow-globe/</loc></url>
-  <url><loc>https://katovia.com/tr/play/snow-globe/</loc></url>
-  <url><loc>https://katovia.com/play/star-maker/</loc></url>
-  <url><loc>https://katovia.com/tr/play/star-maker/</loc></url>
-  <url><loc>https://katovia.com/play/virtual-aquarium/</loc></url>
-  <url><loc>https://katovia.com/tr/play/virtual-aquarium/</loc></url>
-  <url><loc>https://katovia.com/play/virtual-lava-lamp/</loc></url>
-  <url><loc>https://katovia.com/tr/play/virtual-lava-lamp/</loc></url>
-  <url><loc>https://katovia.com/play/zen-garden/</loc></url>
-  <url><loc>https://katovia.com/tr/play/zen-garden/</loc></url>
-  <url><loc>https://katovia.com/</loc></url>
-  <url><loc>https://katovia.com/today/</loc></url>
-  <url><loc>https://katovia.com/play/</loc></url>
-  <url><loc>https://katovia.com/challenge/</loc></url>
-  <url><loc>https://katovia.com/create/</loc></url>
-  <url><loc>https://katovia.com/play/particle-universe/</loc></url>
-  <url><loc>https://katovia.com/play/pixel-piano/</loc></url>
-  <url><loc>https://katovia.com/play/koi-pond/</loc></url>
-  <url><loc>https://katovia.com/play/approve-or-deny/</loc></url>
-  <url><loc>https://katovia.com/play/how-fast-can-you-type/</loc></url>
-  <url><loc>https://katovia.com/play/night-shift-0300/</loc></url>
-  <url><loc>https://katovia.com/play/i-was-born-to-be-great/</loc></url>
-  <url><loc>https://katovia.com/play/sorting-error/</loc></url>
-  <url><loc>https://katovia.com/play/the-liquor-ledger/</loc></url>
-  <url><loc>https://katovia.com/create/language-forge/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://katovia.com/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/"/></url>
+  <url><loc>https://katovia.com/play/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/"/></url>
+  <url><loc>https://katovia.com/today/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/today/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/today/"/></url>
+  <url><loc>https://katovia.com/create/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/create/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/create/"/></url>
+  <url><loc>https://katovia.com/create/language-forge/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/create/language-forge/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/create/language-forge/"/></url>
+  <url><loc>https://katovia.com/play/koi-pond/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/koi-pond/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/koi-pond/"/></url>
+  <url><loc>https://katovia.com/play/particle-universe/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/particle-universe/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/particle-universe/"/></url>
+  <url><loc>https://katovia.com/play/pixel-piano/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/pixel-piano/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/pixel-piano/"/></url>
+  <url><loc>https://katovia.com/play/approve-or-deny/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/approve-or-deny/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/approve-or-deny/"/></url>
+  <url><loc>https://katovia.com/play/how-fast-can-you-type/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/how-fast-can-you-type/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/how-fast-can-you-type/"/></url>
+  <url><loc>https://katovia.com/play/i-was-born-to-be-great/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/i-was-born-to-be-great/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/i-was-born-to-be-great/"/></url>
+  <url><loc>https://katovia.com/play/night-shift-0300/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/night-shift-0300/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/night-shift-0300/"/></url>
+  <url><loc>https://katovia.com/play/sorting-error/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/sorting-error/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/sorting-error/"/></url>
+  <url><loc>https://katovia.com/play/the-liquor-ledger/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/the-liquor-ledger/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/the-liquor-ledger/"/></url>
+  <url><loc>https://katovia.com/play/zen-garden/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/zen-garden/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/zen-garden/"/></url>
+  <url><loc>https://katovia.com/play/liquid-colors/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/liquid-colors/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/liquid-colors/"/></url>
+  <url><loc>https://katovia.com/play/rainy-window/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/rainy-window/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/rainy-window/"/></url>
+  <url><loc>https://katovia.com/play/sand-box/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/sand-box/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/sand-box/"/></url>
+  <url><loc>https://katovia.com/play/star-maker/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/star-maker/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/star-maker/"/></url>
+  <url><loc>https://katovia.com/play/bubble-pop/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/bubble-pop/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/bubble-pop/"/></url>
+  <url><loc>https://katovia.com/play/virtual-aquarium/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/virtual-aquarium/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/virtual-aquarium/"/></url>
+  <url><loc>https://katovia.com/play/virtual-lava-lamp/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/virtual-lava-lamp/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/virtual-lava-lamp/"/></url>
+  <url><loc>https://katovia.com/play/snow-globe/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/snow-globe/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/snow-globe/"/></url>
+  <url><loc>https://katovia.com/play/firefly-garden/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/firefly-garden/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/firefly-garden/"/></url>
+  <url><loc>https://katovia.com/play/stop-at-five/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/stop-at-five/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/stop-at-five/"/></url>
+  <url><loc>https://katovia.com/play/memory-grid/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/memory-grid/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/memory-grid/"/></url>
+  <url><loc>https://katovia.com/play/reaction/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/reaction/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/reaction/"/></url>
+  <url><loc>https://katovia.com/challenge/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/challenge/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/challenge/"/></url>
+  <url><loc>https://katovia.com/games/relaxing/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/relaxing/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/relaxing/"/></url>
+  <url><loc>https://katovia.com/games/creative/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/creative/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/creative/"/></url>
+  <url><loc>https://katovia.com/games/puzzle/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/puzzle/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/puzzle/"/></url>
+  <url><loc>https://katovia.com/games/simulation/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/simulation/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/simulation/"/></url>
+  <url><loc>https://katovia.com/games/skill/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/skill/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/skill/"/></url>
+  <url><loc>https://katovia.com/games/story/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/story/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/story/"/></url>
+  <url><loc>https://katovia.com/games/mobile/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/mobile/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/mobile/"/></url>
+  <url><loc>https://katovia.com/tr/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/"/></url>
+  <url><loc>https://katovia.com/tr/play/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/"/></url>
+  <url><loc>https://katovia.com/tr/today/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/today/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/today/"/></url>
+  <url><loc>https://katovia.com/tr/create/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/create/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/create/"/></url>
+  <url><loc>https://katovia.com/tr/create/language-forge/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/create/language-forge/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/create/language-forge/"/></url>
+  <url><loc>https://katovia.com/tr/play/koi-pond/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/koi-pond/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/koi-pond/"/></url>
+  <url><loc>https://katovia.com/tr/play/particle-universe/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/particle-universe/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/particle-universe/"/></url>
+  <url><loc>https://katovia.com/tr/play/pixel-piano/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/pixel-piano/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/pixel-piano/"/></url>
+  <url><loc>https://katovia.com/tr/play/approve-or-deny/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/approve-or-deny/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/approve-or-deny/"/></url>
+  <url><loc>https://katovia.com/tr/play/how-fast-can-you-type/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/how-fast-can-you-type/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/how-fast-can-you-type/"/></url>
+  <url><loc>https://katovia.com/tr/play/i-was-born-to-be-great/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/i-was-born-to-be-great/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/i-was-born-to-be-great/"/></url>
+  <url><loc>https://katovia.com/tr/play/night-shift-0300/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/night-shift-0300/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/night-shift-0300/"/></url>
+  <url><loc>https://katovia.com/tr/play/sorting-error/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/sorting-error/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/sorting-error/"/></url>
+  <url><loc>https://katovia.com/tr/play/the-liquor-ledger/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/the-liquor-ledger/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/the-liquor-ledger/"/></url>
+  <url><loc>https://katovia.com/tr/play/zen-garden/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/zen-garden/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/zen-garden/"/></url>
+  <url><loc>https://katovia.com/tr/play/liquid-colors/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/liquid-colors/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/liquid-colors/"/></url>
+  <url><loc>https://katovia.com/tr/play/rainy-window/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/rainy-window/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/rainy-window/"/></url>
+  <url><loc>https://katovia.com/tr/play/sand-box/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/sand-box/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/sand-box/"/></url>
+  <url><loc>https://katovia.com/tr/play/star-maker/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/star-maker/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/star-maker/"/></url>
+  <url><loc>https://katovia.com/tr/play/bubble-pop/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/bubble-pop/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/bubble-pop/"/></url>
+  <url><loc>https://katovia.com/tr/play/virtual-aquarium/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/virtual-aquarium/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/virtual-aquarium/"/></url>
+  <url><loc>https://katovia.com/tr/play/virtual-lava-lamp/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/virtual-lava-lamp/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/virtual-lava-lamp/"/></url>
+  <url><loc>https://katovia.com/tr/play/snow-globe/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/snow-globe/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/snow-globe/"/></url>
+  <url><loc>https://katovia.com/tr/play/firefly-garden/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/firefly-garden/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/firefly-garden/"/></url>
+  <url><loc>https://katovia.com/tr/play/stop-at-five/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/stop-at-five/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/stop-at-five/"/></url>
+  <url><loc>https://katovia.com/tr/play/memory-grid/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/memory-grid/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/memory-grid/"/></url>
+  <url><loc>https://katovia.com/tr/play/reaction/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/reaction/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/reaction/"/></url>
+  <url><loc>https://katovia.com/tr/challenge/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/challenge/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/challenge/"/></url>
+  <url><loc>https://katovia.com/tr/games/relaxing/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/relaxing/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/relaxing/"/></url>
+  <url><loc>https://katovia.com/tr/games/creative/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/creative/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/creative/"/></url>
+  <url><loc>https://katovia.com/tr/games/puzzle/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/puzzle/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/puzzle/"/></url>
+  <url><loc>https://katovia.com/tr/games/simulation/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/simulation/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/simulation/"/></url>
+  <url><loc>https://katovia.com/tr/games/skill/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/skill/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/skill/"/></url>
+  <url><loc>https://katovia.com/tr/games/story/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/story/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/story/"/></url>
+  <url><loc>https://katovia.com/tr/games/mobile/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/mobile/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/mobile/"/></url>
 </urlset>
