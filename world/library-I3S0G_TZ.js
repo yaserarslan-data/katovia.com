@@ -1,4 +1,4 @@
-import{d as e,l as t,n,s as r}from"./soundscape-BIbU72lP.js";var i=[{id:`antikythera-mechanism`,tr:{title:`Antikythera Düzeneği`,pages:[{title:`60 saniyede dosya`,body:`
+import{d as e,l as t,n,s as r}from"./soundscape-BpUFG-zR.js";var i=[{id:`antikythera-mechanism`,tr:{title:`Antikythera Düzeneği`,pages:[{title:`60 saniyede dosya`,body:`
 <h4>60 saniyede dosya</h4>
 <div class="bk-card bk-emphasis">
 <p class="bk-quote">
