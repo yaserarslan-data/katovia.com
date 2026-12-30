@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://katovia.com/katovia-world/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/katovia-world/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/katovia-world/"/></url>
+  <url><loc>https://katovia.com/about/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/about/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/about/"/></url>
   <url><loc>https://katovia.com/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/"/></url>
   <url><loc>https://katovia.com/play/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/"/></url>
   <url><loc>https://katovia.com/today/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/today/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/today/"/></url>
@@ -69,6 +71,8 @@
   <url><loc>https://katovia.com/games/skill/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/skill/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/skill/"/></url>
   <url><loc>https://katovia.com/games/story/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/story/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/story/"/></url>
   <url><loc>https://katovia.com/games/mobile/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/mobile/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/mobile/"/></url>
+  <url><loc>https://katovia.com/tr/katovia-world/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/katovia-world/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/katovia-world/"/></url>
+  <url><loc>https://katovia.com/tr/about/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/about/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/about/"/></url>
   <url><loc>https://katovia.com/tr/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/"/></url>
   <url><loc>https://katovia.com/tr/play/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/play/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/play/"/></url>
   <url><loc>https://katovia.com/tr/today/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/today/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/today/"/></url>
@@ -138,4 +142,5 @@
   <url><loc>https://katovia.com/tr/games/skill/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/skill/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/skill/"/></url>
   <url><loc>https://katovia.com/tr/games/story/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/story/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/story/"/></url>
   <url><loc>https://katovia.com/tr/games/mobile/</loc><xhtml:link rel="alternate" hreflang="en" href="https://katovia.com/games/mobile/"/><xhtml:link rel="alternate" hreflang="tr" href="https://katovia.com/tr/games/mobile/"/></url>
+  <url><loc>https://katovia.com/world/</loc></url>
 </urlset>

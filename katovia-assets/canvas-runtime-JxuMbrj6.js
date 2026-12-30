@@ -1,0 +1,2 @@
+/*! Vite preload helper: Copyright (c) 2019-present VoidZero Inc. and Vite contributors. MIT; license: /katovia-assets/vite-runtime-LICENSE.txt */
+import{t as e}from"./canvas-runtime-2W_9pXn3.js";export{e as createCanvasRuntime};
